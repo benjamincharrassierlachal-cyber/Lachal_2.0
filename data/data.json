@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T08:00:03",
+ "generated_at": "2026-12-02T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -130,7 +130,7 @@
    "totaux": {
     "avis": 241,
     "examens": 52,
-    "impressions": 289,
+    "impressions": 292,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -361,14 +361,19 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
-     "auteur": "Sonia Abdelmalek",
+     "auteur": "Carine Basso",
      "note": 5,
-     "texte": "Un grand merci à Marion pour son accueil et son professionnalisme ! Elle est très agréable, à l’écoute et surtout très patiente. Ses explications sont claires et précises, et elle sait encourager et rassurer avec beaucoup de bienveillance. C’est vraiment appréciable de se sentir aussi bien accompagnée. Merci Marion !"
+     "texte": "Un grand merci à toute l’équipe pour son accueil et sa gentillesse ! Après avoir perdu une branche de mes lunettes, ils font le nécessaire pour m’en trouver une de remplacement pour que je puisse repartir avec mes lunettes. Un vrai sens du …"
     },
     {
      "auteur": "Ken Banks",
      "note": 5,
      "texte": "Cette boutique est magnifique. Le personnel est attentif, professionnel, bienveillant et toujours ravi d'aider. Tout le monde a à cœur d'offrir une excellente expérience client. Mon épouse et moi nous y sommes rendus à plusieurs reprises …"
+    },
+    {
+     "auteur": "Sonia Abdelmalek",
+     "note": 5,
+     "texte": "Un grand merci à Marion pour son accueil et son professionnalisme ! Elle est très agréable, à l’écoute et surtout très patiente. Ses explications sont claires et précises, et elle sait encourager et rassurer avec beaucoup de bienveillance. C’est vraiment appréciable de se sentir aussi bien accompagnée. Merci Marion !"
     },
     {
      "auteur": "Stéphane Valade",
@@ -379,16 +384,11 @@
      "auteur": "Angelique Dessuge",
      "note": 5,
      "texte": "J’ai accompagné mon compagnon chez Général d’Optique à Bergerac et nous avons été très bien accueillis. L’équipe est agréable, souriante et professionnelle. Les conseils étaient vraiment pertinents et ils ont pris le temps de bien …"
-    },
-    {
-     "auteur": "ramond sebastien",
-     "note": 5,
-     "texte": "Besoin d'un réparateur pour mes lunettes, J'ai été séduit par l'accueil de sa charmante hotesse. Efficacité et rapidité, ce magasin générale d'Optique m'a donné une réponse immédiate grâce à son outil 3D ou je peux porter mes lunettes dans les 20 minutes... Au top, merci."
     }
    ],
    "totaux": {
     "avis": 274,
-    "examens": 82,
+    "examens": 83,
     "impressions": 36,
     "impressions_depuis": "2026-01-01"
    }
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 232,
+    "avis": 234,
     "examens": 9,
     "impressions": null,
     "impressions_depuis": null
@@ -757,7 +757,7 @@
    ],
    "totaux": {
     "avis": 40,
-    "examens": 49,
+    "examens": 50,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -768,6 +768,12 @@
    "enseigne": "ATOL",
    "ville": "MONTPON-MENESTEROL",
    "derniers_avis": [
+    {
+     "auteur": "Richard Mamont",
+     "note": 5,
+     "texte": "(Translated by Google) Fast and efficient service, very pleasant staff\n\n(Original)\nDépannage rapide efficace personnel très agréable",
+     "date": "2026-12-01"
+    },
     {
      "auteur": "Julie LE MEUR",
      "note": 5,
@@ -791,18 +797,12 @@
      "note": 5,
      "texte": "(Translated by Google) The sales staff were very pleasant and professional; I recommend the Atol Montpon store.\n\n(Original)\nVendeur et vendeuse très agréable   et professionnel recommande la boutique Atol Montpon",
      "date": "2026-11-06"
-    },
-    {
-     "auteur": "Melo Melo",
-     "note": 5,
-     "texte": "(Translated by Google) I went in this morning with my children to have my glasses adjusted. We were greeted by a very kind and attentive man who took the time to talk with the children, answer their questions, and explain how the eye exam works.\n\nThank you to him. See you soon for our new glasses!\n\n(Original)\nJe suis passé ce matin avec mes enfants pour faire resserrer mes lunettes. Nous avons été accueilli par un homme très gentil à l’écoute. Qui a prit le temps de parler avec les enfants et répondre à leur question ainsi que nous expliquer le fonctionnement des contrôle de vue.\n\nMerci à lui. Et à très bientôt pour le choix de nouvelle lunette",
-     "date": "2026-10-22"
     }
    ],
    "totaux": {
-    "avis": 82,
+    "avis": 83,
     "examens": 32,
-    "impressions": 59,
+    "impressions": 60,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -844,9 +844,9 @@
     }
    ],
    "totaux": {
-    "avis": 42,
+    "avis": 43,
     "examens": 8,
-    "impressions": 48,
+    "impressions": 49,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1500,7 +1500,7 @@
    ],
    "totaux": {
     "avis": 64,
-    "examens": 28,
+    "examens": 29,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2369,7 +2369,7 @@
     "impressions": 0,
     "demandes": 1,
     "soumis": 1,
-    "valides": 2,
+    "valides": 3,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -4775,10 +4775,10 @@
     "avis_nouveaux": 1,
     "note": 4.9,
     "avis_cumules": 241,
-    "faces": 0,
+    "faces": 3,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 3,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -7191,9 +7191,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -10407,9 +10407,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -14018,13 +14018,13 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 42,
-    "faces": 0,
+    "avis_cumules": 43,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -14420,13 +14420,13 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.8,
-    "avis_cumules": 82,
-    "faces": 2,
+    "avis_cumules": 83,
+    "faces": 3,
     "branches": 1,
     "goodies": 0,
-    "impressions": 3,
+    "impressions": 4,
     "demandes": 1,
     "soumis": 1,
     "valides": 1,
@@ -14829,9 +14829,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -15224,9 +15224,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.8,
-    "avis_cumules": 232,
+    "avis_cumules": 234,
     "faces": null,
     "branches": null,
     "goodies": null,
