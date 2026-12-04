@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:00:03",
+ "generated_at": "2026-12-04T14:12:58",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,18 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Fred Pio",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent welcome, and very good service and advice.\n\n(Original)\nTrès bon accueil, et très bons services et conseils,",
+     "date": "2026-12-04"
+    },
+    {
+     "auteur": "Muriel barraud",
+     "note": 5,
+     "texte": "(Translated by Google) Hello\nI wanted to say how much I appreciated being pampered during my visit to your store.\n\nI received a kind message from Émilie letting me know that I was entitled to a free eye exam.\nWithout this message, I would have had to wait even longer… as I didn't have an appointment with an ophthalmologist.\nÉmilie then conducted a thorough examination of my vision, which had changed. Without rushing me, she directed me to the MEDADOM consultation, which I found very appropriate.\nFor choosing the lenses and frames, I was also fortunate to have a kind and expert professional who advised me.\nI now have glasses that suit me perfectly, both for my vision and for their aesthetic appeal (people tell me so, and smile at me).\nI sincerely thank Émilie for this special moment; buying eyeglasses is a significant decision.\nHave a good day.\n\n(Original)\nBonjour\nJ’aimerais dire combien j’ai apprécié être «choyée » lors de ma venue dans votre magasin.\nJ’avais reçu un gentil message de Émilie me disant qu’un contrôle de la vue m’était offert.\nSans ce message j’aurai encore attendu …. N’ayant pas de rdv chez un ophtalmologue\nÉmilie a donc procédé à un examen poussé de ma vue qui avait changé, sans me brusquée elle m’a dirigée vers la consultation MEDADOM que j’ai trouvée très appropriée\nPour le choix des verres et des montures j’ai là aussi eu la chance d’avoir une professionnelle douce et experte qui m’a conseillée\nJ’ai maintenant des lunettes qui me vont bien tant pour ma vue que pour le côté esthétique (on me le dit, et on me fait des sourires)\nJe remercie sincèrement Émilie pour ce moment privilégié, acheter des lunettes de vue ce n’est pas anodin\nBonne journée",
+     "date": "2026-12-04"
+    },
+    {
      "auteur": "Paul Mineau",
      "note": 5,
      "texte": "(Translated by Google) A truly top-notch team! A warm welcome, excellent advice, lots of patience, and above all, a genuine ability to listen. They take the time to guide you without ever rushing you. Their professionalism and kindness make all the difference. A huge thank you to the entire ATOL Bergerac team; I recommend them without hesitation! 👓👏\n\n(Original)\nUne équipe vraiment au top ! Accueil chaleureux, excellents conseils, beaucoup de patience et surtout un vrai sens de l’écoute. On prend le temps de vous accompagner sans jamais vous presser. Un professionnalisme et une gentillesse qui font toute la différence. Un grand merci à toute l’équipe d’ATOL Bergerac, je recommande les yeux fermés ! 👓👏",
@@ -68,18 +80,6 @@
      "auteur": "Maria del Carmen Cabral",
      "note": 5,
      "texte": "(Translated by Google) Very happy with my new glasses 👓 I received a very warm welcome and excellent advice from Mélanie 🤩 as always. I'm a very loyal customer of the Bergerac store. Thank you so much 🙏\n\n(Original)\nTrès satisfaite de mes nouvelles lunettes 👓 très bien reçu et conseillé par Mélanie 🤩comme à chaque fois. Je suis très fidèle à la boutique de Bergerac. Merci beaucoup 🙏",
-     "date": "2026-12-02"
-    },
-    {
-     "auteur": "josie mouret",
-     "note": 5,
-     "texte": "(Translated by Google) Emilie is very professional and goes the extra mile to satisfy her clients. Highly recommended.\n\n(Original)\nÉmilie est très  professionnelle  se met en 4 pour satisfaire sa cliente a recommander",
-     "date": "2026-12-02"
-    },
-    {
-     "auteur": "Adam Constant",
-     "note": 5,
-     "texte": "(Translated by Google) A very welcoming and, above all, very efficient team.\n\nI left delighted and, most importantly, with a much clearer understanding!\n\nI highly recommend them.\n\n(Original)\nÉquipe très accueillante et surtout très efficace.\nJe suis sorti ravi et surtout en y voyant beaucoup plus clair !\nJe recommande.",
      "date": "2026-12-02"
     }
    ],
@@ -305,7 +305,7 @@
    ],
    "totaux": {
     "avis": 36,
-    "examens": 5,
+    "examens": 6,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -349,7 +349,7 @@
    ],
    "totaux": {
     "avis": 45,
-    "examens": 11,
+    "examens": 12,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 210,
+    "avis": 212,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 241,
+    "avis": 243,
     "examens": 9,
     "impressions": null,
     "impressions_depuis": null
@@ -510,7 +510,7 @@
    ],
    "totaux": {
     "avis": 14,
-    "examens": 93,
+    "examens": 94,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1148,7 +1148,7 @@
    ],
    "totaux": {
     "avis": 48,
-    "examens": 61,
+    "examens": 62,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
    }
@@ -1236,7 +1236,7 @@
    ],
    "totaux": {
     "avis": 24,
-    "examens": 12,
+    "examens": 13,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1500,7 +1500,7 @@
    ],
    "totaux": {
     "avis": 67,
-    "examens": 29,
+    "examens": 30,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1588,7 +1588,7 @@
    ],
    "totaux": {
     "avis": 30,
-    "examens": 51,
+    "examens": 52,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2375,7 +2375,7 @@
     "impressions": 2,
     "demandes": 3,
     "soumis": 3,
-    "valides": 3,
+    "valides": 5,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -2775,8 +2775,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
    }
@@ -3177,8 +3177,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
    }
@@ -3579,8 +3579,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 2,
+    "soumis": 2,
     "valides": 1,
     "sources": "avis + lyleoo"
    }
@@ -4787,7 +4787,7 @@
     "impressions": 6,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -7197,8 +7197,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 2,
+    "soumis": 2,
     "valides": 1,
     "sources": "avis + lyleoo"
    }
@@ -9207,9 +9207,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -10011,9 +10011,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 1,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -11217,8 +11217,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
    }
@@ -15230,9 +15230,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 9,
+    "avis_nouveaux": 11,
     "note": 4.9,
-    "avis_cumules": 241,
+    "avis_cumules": 243,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -16084,9 +16084,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 210,
+    "avis_cumules": 212,
     "faces": null,
     "branches": null,
     "goodies": null,
