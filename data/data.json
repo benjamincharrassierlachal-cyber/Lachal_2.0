@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:12:58",
+ "generated_at": "2026-12-05T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -84,7 +84,7 @@
     }
    ],
    "totaux": {
-    "avis": 204,
+    "avis": 206,
     "examens": null,
     "impressions": 111,
     "impressions_depuis": "2026-01-01"
@@ -376,14 +376,14 @@
      "texte": "Un grand merci à Marion pour son accueil et son professionnalisme ! Elle est très agréable, à l’écoute et surtout très patiente. Ses explications sont claires et précises, et elle sait encourager et rassurer avec beaucoup de bienveillance. C’est vraiment appréciable de se sentir aussi bien accompagnée. Merci Marion !"
     },
     {
-     "auteur": "Stéphane Valade",
-     "note": 5,
-     "texte": "En déplacement professionnel,  j'ai cassé mes lunettes et j'ai rencontré cette équipe d'une bienveillance extrême qui m'a fait une monture 3D d'attente. Elles m'ont sauvé mon déplacement professionnel. …"
-    },
-    {
      "auteur": "Angelique Dessuge",
      "note": 5,
      "texte": "J’ai accompagné mon compagnon chez Général d’Optique à Bergerac et nous avons été très bien accueillis. L’équipe est agréable, souriante et professionnelle. Les conseils étaient vraiment pertinents et ils ont pris le temps de bien …"
+    },
+    {
+     "auteur": "Stéphane Valade",
+     "note": 5,
+     "texte": "En déplacement professionnel,  j'ai cassé mes lunettes et j'ai rencontré cette équipe d'une bienveillance extrême qui m'a fait une monture 3D d'attente. Elles m'ont sauvé mon déplacement professionnel. …"
     }
    ],
    "totaux": {
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 212,
+    "avis": 213,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -454,19 +454,19 @@
      "texte": "Très bon accueil,  compétence et disponibilité.\nMerci"
     },
     {
-     "auteur": "Elsa Cauty",
-     "note": 5,
-     "texte": "Tres bon accueil avec le sourire rien à redire sur le service"
-    },
-    {
      "auteur": "OLIVE KGM",
      "note": 5,
      "texte": "Excellent accueil du responsable du magasin qui a gentiment trouvé une solution pour réparer gracieusement mes lunettes cassées sur la route des vacances me permettant de continuer mon périple. Un grand merci pour ce professionnalisme qui mérite d'être souligné."
+    },
+    {
+     "auteur": "Dédé Le foux",
+     "note": 5,
+     "texte": "Très bonne expérience, le personnel est formidable très compétent et professionnel je recommande fortement."
     }
    ],
    "totaux": {
     "avis": 243,
-    "examens": 9,
+    "examens": 10,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -928,7 +928,7 @@
    ],
    "totaux": {
     "avis": 65,
-    "examens": 49,
+    "examens": 50,
     "impressions": 116,
     "impressions_depuis": "2026-01-01"
    }
@@ -1116,6 +1116,12 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "Quentin Hayot",
+     "note": 5,
+     "texte": "(Translated by Google) Thank you so much for the express troubleshooting!\n\n(Original)\nMerci beaucoup pour le dépannage express !",
+     "date": "2026-12-04"
+    },
+    {
      "auteur": "Françoise BARRES",
      "note": 5,
      "texte": "(Translated by Google) Professional, attentive, patient, and humorous service... a wide variety of eyeglass styles.\nI recommend them.\n\n(Original)\nAccueil professionnel, à l'écoute, avec patience et humour..nombreux styles de lunettes\nJe recommande",
@@ -1138,17 +1144,11 @@
      "note": 5,
      "texte": "(Translated by Google) Very good experience\n\n(Original)\nTrès bonne expérience",
      "date": "2026-11-21"
-    },
-    {
-     "auteur": "Benjamin Delpy",
-     "note": 5,
-     "texte": "(Translated by Google) Excellent optician's shop! Warm welcome, pleasant and professional staff, always attentive and offering great advice. A wide selection of frames and excellent customer service. I am very satisfied with my experience. I highly recommend this shop!\n\n(Original)\nTrès bon magasin de lunettes ! Accueil chaleureux, personnel agréable et professionnel, toujours à l'écoute et de bon conseil. Un large choix de montures et un accompagnement de qualité. Je suis très satisfait de mon expérience. Je recommande vivement ce magasin !",
-     "date": "2026-11-19"
     }
    ],
    "totaux": {
-    "avis": 48,
-    "examens": 62,
+    "avis": 49,
+    "examens": 63,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
    }
@@ -1280,7 +1280,7 @@
    ],
    "totaux": {
     "avis": 20,
-    "examens": 60,
+    "examens": 61,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1587,7 +1587,7 @@
     }
    ],
    "totaux": {
-    "avis": 30,
+    "avis": 31,
     "examens": 52,
     "impressions": null,
     "impressions_depuis": null
@@ -2373,8 +2373,8 @@
     "branches": 1,
     "goodies": 0,
     "impressions": 2,
-    "demandes": 3,
-    "soumis": 3,
+    "demandes": 4,
+    "soumis": 4,
     "valides": 5,
     "sources": "avis + lyleoo + oomade"
    }
@@ -2777,7 +2777,7 @@
     "impressions": null,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -3572,9 +3572,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 30,
+    "avis_cumules": 31,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -7199,7 +7199,7 @@
     "impressions": null,
     "demandes": 2,
     "soumis": 2,
-    "valides": 1,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -8001,9 +8001,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -10004,15 +10004,15 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 48,
+    "avis_cumules": 49,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 2,
+    "soumis": 2,
     "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
@@ -15237,9 +15237,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 1,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -15858,9 +15858,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 7,
+    "avis_nouveaux": 9,
     "note": 4.9,
-    "avis_cumules": 204,
+    "avis_cumules": 206,
     "faces": 1,
     "branches": 0,
     "goodies": 0,
@@ -16084,9 +16084,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 212,
+    "avis_cumules": 213,
     "faces": null,
     "branches": null,
     "goodies": null,
