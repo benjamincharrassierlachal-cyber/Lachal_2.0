@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:00:03",
+ "generated_at": "2026-12-06T08:00:04",
  "trophy_start_date": null,
  "stores": [
   {
@@ -41,7 +41,7 @@
    ],
    "totaux": {
     "avis": 32,
-    "examens": 21,
+    "examens": 22,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -52,6 +52,12 @@
    "enseigne": "ATOL",
    "ville": "BERGERAC",
    "derniers_avis": [
+    {
+     "auteur": "alain borde",
+     "note": 4,
+     "texte": "(Translated by Google) Excellent welcome, attentive listening, helpful advice and satisfaction.\n\n(Original)\nTrès bon accueil, écoute, conseils et satisfaction.",
+     "date": "2026-12-05"
+    },
     {
      "auteur": "Fred Pio",
      "note": 5,
@@ -75,16 +81,10 @@
      "note": 5,
      "texte": "(Translated by Google) Truly, a superb experience... Sometimes, you walk in (almost at random, as they say) and the effect happens in seconds, without any fanfare, simply for the pleasure of sharing one's experience with humility, with the sole aim of \"serving\" to the best of one's ability. And it was wonderful to be able to express this without pretense!\n\nYes, a huge THANK YOU, Mr. Jean-Paul, for your exceptional professionalism, your welcome suggestions, your wise advice. The package was perfectly crafted, the whole thing refined, and, to top it all off, punctuated with a few welcome anecdotes, a great deal of warmth, and empathy... A true professional, without any pretense whatsoever!\n\nI can't say I found the perfect fit, but I certainly found the right glasses for my vision, with a perspective that leads me to believe that the aim of this visit is to suggest that all is not lost in this world (and a heartfelt thank you also to my partner for their invaluable insights and advice). Many thanks again, and happy holidays.\n\nBrigitte L.\n\n(Original)\nVraiment, une superbe expérience ... Parfois, on entre (un peu au hasard, il n'en est point dit-on) et l'effet se produit en quelques secondes, sans esbroufe, juste pour ce plaisir de communiquer son expérience avec humilité, avec le seul dessein de \"servir\" au mieux et mieux fut , comme il est bon alors de pouvoir le signifier sans simuler!\nOui grand MERCI Mr Jean-Paul pour votre très grand professionnalisme, vos suggestions bienvenues, vos conseils avisés, le package a été parfaitement élaboré, l'ensemble peaufiné et , pour parfaire, ponctué de quelques anecdotes bienvenues, beaucoup de sympathie, d'empathie ... Un pro, un vrai, sans simulacre qui soit !\nJe ne peux pas dire que j'ai trouvé chaussure à mon pied, mais lunettes à ma vue, nul doute, avec un point de vue qui me laisse penser que l'optique de cette visite est une perspective laissant augurer que tout n'est peut-être pas perdu dans ce monde (et un chaleureux merci également au binôme du jour pour ses précieux avis et conseils).\nEncore bien des mercis, douce fin d'année.\nBrigitte.L",
      "date": "2026-12-02"
-    },
-    {
-     "auteur": "Maria del Carmen Cabral",
-     "note": 5,
-     "texte": "(Translated by Google) Very happy with my new glasses 👓 I received a very warm welcome and excellent advice from Mélanie 🤩 as always. I'm a very loyal customer of the Bergerac store. Thank you so much 🙏\n\n(Original)\nTrès satisfaite de mes nouvelles lunettes 👓 très bien reçu et conseillé par Mélanie 🤩comme à chaque fois. Je suis très fidèle à la boutique de Bergerac. Merci beaucoup 🙏",
-     "date": "2026-12-02"
     }
    ],
    "totaux": {
-    "avis": 206,
+    "avis": 207,
     "examens": null,
     "impressions": 111,
     "impressions_depuis": "2026-01-01"
@@ -273,6 +273,12 @@
    "ville": "EXCIDEUIL",
    "derniers_avis": [
     {
+     "auteur": "Nico Rossi-Magnin",
+     "note": 5,
+     "texte": "(Translated by Google) Very professional\n\n(Original)\nTres professionnel",
+     "date": "2026-12-05"
+    },
+    {
      "auteur": "Jean Claue Sengence",
      "note": 4,
      "texte": "(Translated by Google) Very welcoming. Competent and efficient service.\n\n(Original)\nTres bon accueil. Compétence et service efficace.",
@@ -295,16 +301,10 @@
      "note": 5,
      "texte": "Acceuil très sympathique avec une large gamme de choix tendances\n\n(Translated by Google)\nVery friendly welcome with a wide range of trendy choices",
      "date": "2026-09-17"
-    },
-    {
-     "auteur": "marie-helene Lelong",
-     "note": 5,
-     "texte": "Réactivité, efficacité : prise en compte de l'urgence de ma situation. Respect des délais.\n\n(Translated by Google)\nResponsiveness, efficiency: they took into account the urgency of my situation and respected the deadlines.",
-     "date": "2026-09-06"
     }
    ],
    "totaux": {
-    "avis": 36,
+    "avis": 37,
     "examens": 6,
     "impressions": null,
     "impressions_depuis": null
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 277,
+    "avis": 278,
     "examens": 83,
     "impressions": 36,
     "impressions_depuis": "2026-01-01"
@@ -420,13 +420,13 @@
      "texte": "Bel accueil. André est un très bon professionnel, patient, très présent, agréable et très à propos. L'accompagnement a pris beaucoup de temps...sans pour autant altérer sa disponibilité …"
     },
     {
-     "auteur": "amélie perrier",
+     "auteur": "m b",
      "note": 5,
-     "texte": "Très bon accueil, conseils au top, prise en charge au top. Je recommande +++"
+     "texte": "L'équipe est accueillante, à l'écoute, de bon conseil et prend le temps pour nous aider à choisir."
     }
    ],
    "totaux": {
-    "avis": 213,
+    "avis": 217,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -449,11 +449,6 @@
      "texte": "Super sympas.\nOn est venue avec des lunettes neuve qui ont pris très chère par un retour de branche. La jeune dame nous les à réparé gratuitement c'est un miracle."
     },
     {
-     "auteur": "Chritian Pouget",
-     "note": 5,
-     "texte": "Très bon accueil,  compétence et disponibilité.\nMerci"
-    },
-    {
      "auteur": "OLIVE KGM",
      "note": 5,
      "texte": "Excellent accueil du responsable du magasin qui a gentiment trouvé une solution pour réparer gracieusement mes lunettes cassées sur la route des vacances me permettant de continuer mon périple. Un grand merci pour ce professionnalisme qui mérite d'être souligné."
@@ -462,10 +457,15 @@
      "auteur": "Dédé Le foux",
      "note": 5,
      "texte": "Très bonne expérience, le personnel est formidable très compétent et professionnel je recommande fortement."
+    },
+    {
+     "auteur": "Sabine Dias De Oliveira E Silva Jacob",
+     "note": 5,
+     "texte": "Magasin très accueillant et à l'écoute.\nMon fils à cassé ses lunettes et en l'espace de quelques jours elles étaient réparée."
     }
    ],
    "totaux": {
-    "avis": 243,
+    "avis": 244,
     "examens": 10,
     "impressions": null,
     "impressions_depuis": null
@@ -477,6 +477,12 @@
    "enseigne": "LACHAL OPTICIEN",
    "ville": "HAUTEFORT",
    "derniers_avis": [
+    {
+     "auteur": "Yvette Lea",
+     "note": 5,
+     "texte": "(Translated by Google) Three satisfactions\n\n(Original)\nTres satisfette",
+     "date": "2026-12-05"
+    },
     {
      "auteur": "Mireille Forestier",
      "note": 5,
@@ -500,16 +506,10 @@
      "note": 5,
      "texte": "Accueil très sympathique et de très bon conseille j’y reviendrais\n\n(Translated by Google)\nA very friendly welcome and excellent advice, I will definitely return.",
      "date": "2026-07-28"
-    },
-    {
-     "auteur": "IC solution pro",
-     "note": 5,
-     "texte": "Je recommande fortement cet établissement. Personnel très pro et SAV +++\n\n(Translated by Google)\nI highly recommend this establishment. Very professional staff and excellent customer service.",
-     "date": "2026-03-06"
     }
    ],
    "totaux": {
-    "avis": 14,
+    "avis": 15,
     "examens": 94,
     "impressions": null,
     "impressions_depuis": null
@@ -554,7 +554,7 @@
    ],
    "totaux": {
     "avis": 25,
-    "examens": 21,
+    "examens": 22,
     "impressions": 28,
     "impressions_depuis": "2026-01-01"
    }
@@ -636,7 +636,7 @@
     }
    ],
    "totaux": {
-    "avis": 164,
+    "avis": 165,
     "examens": 19,
     "impressions": 71,
     "impressions_depuis": "2026-01-01"
@@ -648,6 +648,12 @@
    "enseigne": "ATOL",
    "ville": "MONTAUBAN-DE-BRETAGNE",
    "derniers_avis": [
+    {
+     "auteur": "Laura Duvaux",
+     "note": 5,
+     "texte": "(Translated by Google) Always a warm welcome from the whole team, excellent advice, very professional and attentive.\nI highly recommend this shop.\n\n(Original)\nToujours bien reçu par toute l'équipe, de très bon conseils, très professionnels et à l'écoutes.\nJe vous recommande cette boutique.",
+     "date": "2026-12-05"
+    },
     {
      "auteur": "Patrice. Figarol",
      "note": 5,
@@ -671,16 +677,10 @@
      "note": 5,
      "texte": "Merci à Chrystelle et son equipe, ici on vous accorde du temps, il y a toujours des bons conseils, un service irréprochable et le sourire, je trouve personnellement qu'il n'y a pas tout ça à la fois chez vos concurrents, ne changez rien !\n\n(Translated by Google)\nThanks to Chrystelle and her team, here we give you time, there is always good advice, impeccable service and a smile, I personally find that your competitors don't have all of that at the same time, don't change a thing!",
      "date": "2025-04-18"
-    },
-    {
-     "auteur": "Marie Rodrigues",
-     "note": 5,
-     "texte": "Très satisfaite, accueil et conseil de qualité, c est avec plaisir que je retournerai chez eux pour mes prochaines lunettes\n\n(Translated by Google)\nVery satisfied, welcome and quality advice, it is with pleasure that I will return to them for my next glasses",
-     "date": "2025-04-13"
     }
    ],
    "totaux": {
-    "avis": 26,
+    "avis": 27,
     "examens": 11,
     "impressions": null,
     "impressions_depuis": null
@@ -1061,7 +1061,7 @@
    "totaux": {
     "avis": 64,
     "examens": 14,
-    "impressions": 78,
+    "impressions": 79,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1500,7 +1500,7 @@
    ],
    "totaux": {
     "avis": 67,
-    "examens": 30,
+    "examens": 31,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1588,7 +1588,7 @@
    ],
    "totaux": {
     "avis": 31,
-    "examens": 52,
+    "examens": 54,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2375,7 +2375,7 @@
     "impressions": 2,
     "demandes": 4,
     "soumis": 4,
-    "valides": 5,
+    "valides": 6,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -3170,16 +3170,16 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 36,
+    "avis_cumules": 37,
     "faces": null,
     "branches": null,
     "goodies": null,
     "impressions": null,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -3579,9 +3579,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 2,
-    "soumis": 2,
-    "valides": 1,
+    "demandes": 4,
+    "soumis": 4,
+    "valides": 3,
     "sources": "avis + lyleoo"
    }
   ],
@@ -4383,9 +4383,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -6393,7 +6393,7 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 1,
-    "demandes": 0,
+    "demandes": 1,
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
@@ -6793,8 +6793,8 @@
     "avis_cumules": 64,
     "faces": 0,
     "branches": 0,
-    "goodies": 0,
-    "impressions": 0,
+    "goodies": 1,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 1,
@@ -7197,9 +7197,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 2,
-    "soumis": 2,
-    "valides": 2,
+    "demandes": 3,
+    "soumis": 3,
+    "valides": 3,
     "sources": "avis + lyleoo"
    }
   ],
@@ -7592,9 +7592,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.6,
-    "avis_cumules": 26,
+    "avis_cumules": 27,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -8404,7 +8404,7 @@
     "goodies": 0,
     "impressions": 0,
     "demandes": 0,
-    "soumis": 0,
+    "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
@@ -10013,7 +10013,7 @@
     "impressions": 0,
     "demandes": 2,
     "soumis": 2,
-    "valides": 2,
+    "valides": 3,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -11210,9 +11210,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.7,
-    "avis_cumules": 14,
+    "avis_cumules": 15,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -12818,9 +12818,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 164,
+    "avis_cumules": 165,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -14828,9 +14828,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 277,
+    "avis_cumules": 278,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15230,9 +15230,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 11,
+    "avis_nouveaux": 12,
     "note": 4.9,
-    "avis_cumules": 243,
+    "avis_cumules": 244,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -15858,9 +15858,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 9,
+    "avis_nouveaux": 10,
     "note": 4.9,
-    "avis_cumules": 206,
+    "avis_cumules": 207,
     "faces": 1,
     "branches": 0,
     "goodies": 0,
@@ -16084,9 +16084,9 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "avis_nouveaux": 4,
+    "avis_nouveaux": 8,
     "note": 4.9,
-    "avis_cumules": 213,
+    "avis_cumules": 217,
     "faces": null,
     "branches": null,
     "goodies": null,
