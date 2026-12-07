@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:00:04",
+ "generated_at": "2026-12-07T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,12 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Muriel barraud",
+     "note": 5,
+     "texte": "(Translated by Google) Hello\nI wanted to say how much I appreciated being pampered during my visit to your store.\n\nI received a kind message from Émilie letting me know that I was entitled to a free eye exam.\nWithout this message, I would have had to wait even longer… as I didn't have an appointment with an ophthalmologist.\nÉmilie then conducted a thorough examination of my vision, which had changed. Without rushing me, she directed me to the MEDADOM consultation, which I found very appropriate.\nFor choosing the lenses and frames, I was also fortunate to have a kind and expert professional who advised me.\nI now have glasses that suit me perfectly, both for my vision and for their aesthetic appeal (people tell me so, and smile at me).\nI sincerely thank Émilie for this special moment; buying eyeglasses is a significant decision.\nHave a good day.\n\n(Original)\nBonjour\nJ’aimerais dire combien j’ai apprécié être «choyée » lors de ma venue dans votre magasin.\nJ’avais reçu un gentil message de Émilie me disant qu’un contrôle de la vue m’était offert.\nSans ce message j’aurai encore attendu …. N’ayant pas de rdv chez un ophtalmologue\nÉmilie a donc procédé à un examen poussé de ma vue qui avait changé, sans me brusquée elle m’a dirigée vers la consultation MEDADOM que j’ai trouvée très appropriée\nPour le choix des verres et des montures j’ai là aussi eu la chance d’avoir une professionnelle douce et experte qui m’a conseillée\nJ’ai maintenant des lunettes qui me vont bien tant pour ma vue que pour le côté esthétique (on me le dit, et on me fait des sourires)\nJe remercie sincèrement Émilie pour ce moment privilégié, acheter des lunettes de vue ce n’est pas anodin\nBonne journée",
+     "date": "2026-12-04"
+    },
+    {
      "auteur": "alain borde",
      "note": 4,
      "texte": "(Translated by Google) Excellent welcome, attentive listening, helpful advice and satisfaction.\n\n(Original)\nTrès bon accueil, écoute, conseils et satisfaction.",
@@ -62,12 +68,6 @@
      "auteur": "Fred Pio",
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome, and very good service and advice.\n\n(Original)\nTrès bon accueil, et très bons services et conseils,",
-     "date": "2026-12-04"
-    },
-    {
-     "auteur": "Muriel barraud",
-     "note": 5,
-     "texte": "(Translated by Google) Hello\nI wanted to say how much I appreciated being pampered during my visit to your store.\n\nI received a kind message from Émilie letting me know that I was entitled to a free eye exam.\nWithout this message, I would have had to wait even longer… as I didn't have an appointment with an ophthalmologist.\nÉmilie then conducted a thorough examination of my vision, which had changed. Without rushing me, she directed me to the MEDADOM consultation, which I found very appropriate.\nFor choosing the lenses and frames, I was also fortunate to have a kind and expert professional who advised me.\nI now have glasses that suit me perfectly, both for my vision and for their aesthetic appeal (people tell me so, and smile at me).\nI sincerely thank Émilie for this special moment; buying eyeglasses is a significant decision.\nHave a good day.\n\n(Original)\nBonjour\nJ’aimerais dire combien j’ai apprécié être «choyée » lors de ma venue dans votre magasin.\nJ’avais reçu un gentil message de Émilie me disant qu’un contrôle de la vue m’était offert.\nSans ce message j’aurai encore attendu …. N’ayant pas de rdv chez un ophtalmologue\nÉmilie a donc procédé à un examen poussé de ma vue qui avait changé, sans me brusquée elle m’a dirigée vers la consultation MEDADOM que j’ai trouvée très appropriée\nPour le choix des verres et des montures j’ai là aussi eu la chance d’avoir une professionnelle douce et experte qui m’a conseillée\nJ’ai maintenant des lunettes qui me vont bien tant pour ma vue que pour le côté esthétique (on me le dit, et on me fait des sourires)\nJe remercie sincèrement Émilie pour ce moment privilégié, acheter des lunettes de vue ce n’est pas anodin\nBonne journée",
      "date": "2026-12-04"
     },
     {
@@ -273,6 +273,12 @@
    "ville": "EXCIDEUIL",
    "derniers_avis": [
     {
+     "auteur": "David Bouche",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent welcome and advice\n\n(Original)\nAccueil et conseil parfaits",
+     "date": "2026-12-06"
+    },
+    {
      "auteur": "Nico Rossi-Magnin",
      "note": 5,
      "texte": "(Translated by Google) Very professional\n\n(Original)\nTres professionnel",
@@ -295,16 +301,10 @@
      "note": 5,
      "texte": "Super service ,",
      "date": "2026-10-23"
-    },
-    {
-     "auteur": "Mélanie Duprat",
-     "note": 5,
-     "texte": "Acceuil très sympathique avec une large gamme de choix tendances\n\n(Translated by Google)\nVery friendly welcome with a wide range of trendy choices",
-     "date": "2026-09-17"
     }
    ],
    "totaux": {
-    "avis": 37,
+    "avis": 38,
     "examens": 6,
     "impressions": null,
     "impressions_depuis": null
@@ -410,14 +410,14 @@
      "texte": "Accueil, polis, écoute et disponibilité. Rien à dire. Cela n'est pas le cas partout. Il faut savoir dire les choses positives et non pas que le négatif. C'est trés agréable. Merci à l'équipe."
     },
     {
-     "auteur": "Rose Chouchou",
-     "note": 5,
-     "texte": "Un très bon accueil. Très professionnel et très courtois. Une bonne adresse a recommander. Je suis ravie du traitement de mon dossier. Bonne continuation."
-    },
-    {
      "auteur": "Pétula Lombard",
      "note": 5,
      "texte": "Bel accueil. André est un très bon professionnel, patient, très présent, agréable et très à propos. L'accompagnement a pris beaucoup de temps...sans pour autant altérer sa disponibilité …"
+    },
+    {
+     "auteur": "Rose Chouchou",
+     "note": 5,
+     "texte": "Un très bon accueil. Très professionnel et très courtois. Une bonne adresse a recommander. Je suis ravie du traitement de mon dossier. Bonne continuation."
     },
     {
      "auteur": "m b",
@@ -1160,6 +1160,12 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "Valérie Lavergne",
+     "note": 5,
+     "texte": "(Translated by Google) Lohane provided a very warm welcome and tailored advice. Professional service.\nI highly recommend this optician.\n\n(Original)\nTrès bon accueil et conseils adaptés de Lohane.\nPrise en charge professionnelle.\nJe recommande vivement cet opticien.",
+     "date": "2026-12-06"
+    },
+    {
      "auteur": "solene brunelle",
      "note": 5,
      "texte": "(Translated by Google) A very competent optician and a very good experience at Atol, I highly recommend them.\n\n(Original)\nUne opticienne très compétente et une très bonne expérience chez Atol je recommande vivement",
@@ -1182,16 +1188,10 @@
      "note": 5,
      "texte": "L'accueil  agréable, le choix des montures et des verres conseillés par des jeunes opticiens compétents\n.service rapide.\nLes garanties sont intéressantes.\nLe magasin est tres bien agencé\nJe recommande\n\n(Translated by Google)\nThe welcome was pleasant, and the selection of frames and lenses was recommended by knowledgeable young opticians.\n\nFast service.\n\nThe warranties are attractive.\n\nThe store is very well laid out.\nI recommend it.",
      "date": "2026-08-03"
-    },
-    {
-     "auteur": "Vincent",
-     "note": 5,
-     "texte": "Accueil, service, réparation, tout est fait pour vous arranger et vous satisfaire.\n\n(Translated by Google)\nReception, service, repairs, everything is done to accommodate you and satisfy you.",
-     "date": "2026-08-01"
     }
    ],
    "totaux": {
-    "avis": 37,
+    "avis": 38,
     "examens": 47,
     "impressions": null,
     "impressions_depuis": null
@@ -2377,6 +2377,22 @@
     "soumis": 4,
     "valides": 6,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 65,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "11": [
@@ -2778,6 +2794,22 @@
     "demandes": 1,
     "soumis": 1,
     "valides": 1,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 45,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
     "sources": "avis + lyleoo"
    }
   ],
@@ -3181,6 +3213,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 1,
+    "note": 4.8,
+    "avis_cumules": 38,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "13": [
@@ -3582,6 +3630,22 @@
     "demandes": 4,
     "soumis": 4,
     "valides": 3,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 31,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -3985,6 +4049,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 46,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "15": [
@@ -4386,6 +4466,22 @@
     "demandes": 1,
     "soumis": 1,
     "valides": 1,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 32,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
     "sources": "avis + lyleoo"
    }
   ],
@@ -4789,6 +4885,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 241,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "18": [
@@ -5180,6 +5292,22 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 15,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 15,
@@ -5593,6 +5721,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 53,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "2": [
@@ -5995,6 +6139,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 47,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "20": [
@@ -6397,6 +6557,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 25,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "21": [
@@ -6799,6 +6975,22 @@
     "soumis": 0,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.6,
+    "avis_cumules": 64,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "22": [
@@ -7201,6 +7393,22 @@
     "soumis": 3,
     "valides": 3,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.7,
+    "avis_cumules": 67,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "24": [
@@ -7593,6 +7801,22 @@
     "debut": "2026-11-30",
     "fin": "2026-12-06",
     "avis_nouveaux": 1,
+    "note": 4.6,
+    "avis_cumules": 27,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
     "note": 4.6,
     "avis_cumules": 27,
     "faces": null,
@@ -8005,6 +8229,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 20,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "27": [
@@ -8407,6 +8647,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 137,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "28": [
@@ -8808,6 +9064,22 @@
     "demandes": 0,
     "soumis": 0,
     "valides": 1,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 6,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
     "sources": "avis + lyleoo"
    }
   ],
@@ -9211,6 +9483,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 24,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "3": [
@@ -9613,6 +9901,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.7,
+    "avis_cumules": 60,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "30": [
@@ -10015,6 +10319,22 @@
     "soumis": 2,
     "valides": 3,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 49,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "31": [
@@ -10416,6 +10736,22 @@
     "demandes": 2,
     "soumis": 2,
     "valides": 2,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.5,
+    "avis_cumules": 40,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
     "sources": "avis + lyleoo"
    }
   ],
@@ -10819,6 +11155,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 1,
+    "note": 5,
+    "avis_cumules": 38,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "33": [
@@ -11221,6 +11573,22 @@
     "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.7,
+    "avis_cumules": 15,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 1,
+    "sources": "avis + lyleoo"
    }
   ],
   "34": [
@@ -11612,6 +11980,22 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 19,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 19,
@@ -12025,6 +12409,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 6,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "36": [
@@ -12417,6 +12817,22 @@
     "debut": "2026-11-30",
     "fin": "2026-12-06",
     "avis_nouveaux": 1,
+    "note": 5,
+    "avis_cumules": 5,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 5,
     "faces": null,
@@ -12829,6 +13245,22 @@
     "soumis": 0,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 165,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "38": [
@@ -13221,6 +13653,22 @@
     "debut": "2026-11-30",
     "fin": "2026-12-06",
     "avis_nouveaux": 1,
+    "note": 5,
+    "avis_cumules": 139,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 139,
     "faces": null,
@@ -13633,6 +14081,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.7,
+    "avis_cumules": 29,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "5": [
@@ -14035,6 +14499,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 43,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "6": [
@@ -14437,6 +14917,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.8,
+    "avis_cumules": 83,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "703": [
@@ -14839,6 +15335,22 @@
     "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 278,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "780": [
@@ -15240,6 +15752,22 @@
     "demandes": 1,
     "soumis": 1,
     "valides": 2,
+    "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 244,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
     "sources": "avis + lyleoo"
    }
   ],
@@ -15643,6 +16171,22 @@
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 56,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": 0,
+    "soumis": 0,
+    "valides": 0,
+    "sources": "avis + lyleoo"
    }
   ],
   "25": [
@@ -15869,6 +16413,22 @@
     "soumis": null,
     "valides": null,
     "sources": "avis + oomade"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 207,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": null,
+    "soumis": null,
+    "valides": null,
+    "sources": "avis"
    }
   ],
   "570": [
@@ -16095,6 +16655,22 @@
     "soumis": null,
     "valides": null,
     "sources": "avis"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
+    "avis_nouveaux": 0,
+    "note": 4.9,
+    "avis_cumules": 217,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": null,
+    "soumis": null,
+    "valides": null,
+    "sources": "avis"
    }
   ],
   "9": [
@@ -16310,6 +16886,22 @@
     "semaine": "2026-S49",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
+    "avis_nouveaux": 0,
+    "note": 5,
+    "avis_cumules": 55,
+    "faces": null,
+    "branches": null,
+    "goodies": null,
+    "impressions": null,
+    "demandes": null,
+    "soumis": null,
+    "valides": null,
+    "sources": "avis"
+   },
+   {
+    "semaine": "2026-S50",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13",
     "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 55,
