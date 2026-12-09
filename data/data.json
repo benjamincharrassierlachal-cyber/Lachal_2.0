@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:00:04",
+ "generated_at": "2026-12-09T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -97,6 +97,12 @@
    "ville": "BOULAZAC",
    "derniers_avis": [
     {
+     "auteur": "Alexandre Liesse",
+     "note": 5,
+     "texte": "(Translated by Google) Professional team and excellent advice\n\n(Original)\nEquipe professionnelle et de très bon conseils",
+     "date": "2026-12-08"
+    },
+    {
      "auteur": "Louise Alain",
      "note": 5,
      "texte": "(Translated by Google) Once again, I thank Atol for this wonderful experience where I found exactly what I was looking for among their wide selection of frames.\nI received a very warm welcome from their team, with their smiles and professionalism. I highly recommend this optician! 😊\n\n(Original)\nEncore une fois je remercie Atol pour cette super expérience chez eux ou j’ai trouvé mon bonheur parmi un large choix de montures\nJ’ai été très bien accueillie par leur équipe, avec le sourire et leur professionnalisme je recommande cet opticien mille fois 😊",
@@ -119,17 +125,11 @@
      "note": 5,
      "texte": "(Translated by Google) A team of professionals, thank you so much Quentin for the advice, I am really very satisfied.\n\n(Original)\nUne équipe de professionnels merci beaucoup Quentin pour les conseils je suis vraiment très satisfaite",
      "date": "2026-11-28"
-    },
-    {
-     "auteur": "Jessica Cougot",
-     "note": 5,
-     "texte": "(Translated by Google) I've been an Atol customer for a very long time, at least 8 years, and I'm still just as satisfied with both the staff and the products. Thank you very much.\n\n(Original)\nCliente depuis très longtemps chez Atol, au moins 8 ans, toujours aussi satisfaite, des équipes comme des produits. Merci beaucoup",
-     "date": "2026-11-27"
     }
    ],
    "totaux": {
-    "avis": 243,
-    "examens": 54,
+    "avis": 244,
+    "examens": 57,
     "impressions": 295,
     "impressions_depuis": "2026-01-01"
    }
@@ -349,7 +349,7 @@
    ],
    "totaux": {
     "avis": 45,
-    "examens": 12,
+    "examens": 13,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 280,
+    "avis": 281,
     "examens": 83,
     "impressions": 36,
     "impressions_depuis": "2026-01-01"
@@ -444,6 +444,11 @@
      "texte": "⭐⭐⭐⭐⭐\nTrès bonne expérience chez Générale d’Optique à Tulle ! Une équipe accueillante, souriante et professionnelle, toujours à l’écoute et de très bon conseil. Un …"
     },
     {
+     "auteur": "Philippe Nevendel",
+     "note": 5,
+     "texte": "Très bon accueil a l'écoute des clients très bon service et rapide un grand merci"
+    },
+    {
      "auteur": "Ivan",
      "note": 5,
      "texte": "Super sympas.\nOn est venue avec des lunettes neuve qui ont pris très chère par un retour de branche. La jeune dame nous les à réparé gratuitement c'est un miracle."
@@ -457,15 +462,10 @@
      "auteur": "Jérôme Neuville",
      "note": 5,
      "texte": "Bon accueil et service sympathique. Merci"
-    },
-    {
-     "auteur": "Dédé Le foux",
-     "note": 5,
-     "texte": "Très bonne expérience, le personnel est formidable très compétent et professionnel je recommande fortement."
     }
    ],
    "totaux": {
-    "avis": 244,
+    "avis": 245,
     "examens": 10,
     "impressions": null,
     "impressions_depuis": null
@@ -510,7 +510,7 @@
    ],
    "totaux": {
     "avis": 15,
-    "examens": 94,
+    "examens": 98,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -693,6 +693,12 @@
    "ville": "MONTBRON",
    "derniers_avis": [
     {
+     "auteur": "anne laurence dubas",
+     "note": 5,
+     "texte": "(Translated by Google) Always a warm welcome 👍 and incredibly kind, I really appreciate the interactions.\n\n(Original)\nToujours bien reçu 👍 et d'une gentillesse imparable, j'apprécie beaucoup les échanges",
+     "date": "2026-12-08"
+    },
+    {
      "auteur": "Andy F",
      "note": 5,
      "texte": "Great service. We were seen quickly and the lovely lady in the shop made the whole process very simple. We’re really satisfied with our new glasses.",
@@ -712,7 +718,7 @@
     }
    ],
    "totaux": {
-    "avis": 6,
+    "avis": 7,
     "examens": 10,
     "impressions": null,
     "impressions_depuis": null
@@ -757,7 +763,7 @@
    ],
    "totaux": {
     "avis": 40,
-    "examens": 51,
+    "examens": 52,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -768,6 +774,12 @@
    "enseigne": "ATOL",
    "ville": "MONTPON-MENESTEROL",
    "derniers_avis": [
+    {
+     "auteur": "Christian pozo",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent service, the opticians at Atol in Montpon are very efficient and responsive. The arm of my glasses broke twice and I never left without a solution, replacements each time and even a 3D print of a spare pair of glasses when I had to leave for three weeks. I therefore recommend the opticians at Atol without hesitation.\n\n(Original)\nTrès bon accueil,les opticiens de chez Atol à Montpon sont très efficaces et réactifs ,la branche de mes lunettes se sont cassées deux fois et je ne suis jamais reparti sans une solution,remplacements à chaque fois et même une impression trois D d’une paire de lunettes de dépannage lorsque je devais partir pour trois semaines durant,je recommande donc les opticiens de chez Atol les deux yeux fermés.",
+     "date": "2026-12-08"
+    },
     {
      "auteur": "Richard Mamont",
      "note": 5,
@@ -791,16 +803,10 @@
      "note": 5,
      "texte": "(Translated by Google) I came in this morning without an appointment and was warmly welcomed by the team. The bearded replacement took excellent care of me, helping me put in my contact lenses. The same was true for his female colleague whom I saw earlier in the week.\n\nI received helpful advice from all three of the people who assisted me. So thank you to all three of you.\nMs. Guzman M.\n\n(Original)\nJe suis venue ce matin sans RDV, j'ai été bien accueillie par l'équipe. Le remplaçant \"barbu\" c'est très bien occupée de moi pour m'aider à mettre mes lentilles de contact. Ainsi que c'est collègue femme que j'ai vu plus tôt dans la semaine.\nJ'ai reçu de bon conseil de la part de c'est 3 personnes qui se sont occupés de moi. Alors merci à vous 3.\nMme Guzman M.",
      "date": "2026-11-07"
-    },
-    {
-     "auteur": "Elodie Youssouf",
-     "note": 5,
-     "texte": "(Translated by Google) The sales staff were very pleasant and professional; I recommend the Atol Montpon store.\n\n(Original)\nVendeur et vendeuse très agréable   et professionnel recommande la boutique Atol Montpon",
-     "date": "2026-11-06"
     }
    ],
    "totaux": {
-    "avis": 83,
+    "avis": 84,
     "examens": 32,
     "impressions": 60,
     "impressions_depuis": "2026-01-01"
@@ -928,7 +934,7 @@
    ],
    "totaux": {
     "avis": 66,
-    "examens": 51,
+    "examens": 53,
     "impressions": 116,
     "impressions_depuis": "2026-01-01"
    }
@@ -1016,7 +1022,7 @@
    ],
    "totaux": {
     "avis": 29,
-    "examens": 23,
+    "examens": 24,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1061,7 +1067,7 @@
    "totaux": {
     "avis": 64,
     "examens": 14,
-    "impressions": 79,
+    "impressions": 81,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1148,7 +1154,7 @@
    ],
    "totaux": {
     "avis": 49,
-    "examens": 63,
+    "examens": 64,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
    }
@@ -1159,6 +1165,18 @@
    "enseigne": "ATOL",
    "ville": "SOUILLAC",
    "derniers_avis": [
+    {
+     "auteur": "Lydia Aussant",
+     "note": 5,
+     "texte": "(Translated by Google) Very attentive and offered good advice\n\n(Original)\nTrès à l’écoute et de bons conseils",
+     "date": "2026-12-08"
+    },
+    {
+     "auteur": "Fabienne Betaille",
+     "note": 5,
+     "texte": "(Translated by Google) Very good opticians\n\n(Original)\nTrès bons opticiens",
+     "date": "2026-12-08"
+    },
     {
      "auteur": "Valérie Lavergne",
      "note": 5,
@@ -1176,22 +1194,10 @@
      "note": 5,
      "texte": "(Translated by Google) very good optician;\n\n(Original)\ntrès bon opticien ;",
      "date": "2026-10-18"
-    },
-    {
-     "auteur": "Jean Marc Perronnet",
-     "note": 5,
-     "texte": "Super accueil de la part du personnel et en plus on m a dépanné suite à un pb de branche cassée, merci beaucoup.\n\n(Translated by Google)\nThe staff were very welcoming and they even helped me out with a broken branch, thank you very much.",
-     "date": "2026-09-26"
-    },
-    {
-     "auteur": "Cecile Juju",
-     "note": 5,
-     "texte": "L'accueil  agréable, le choix des montures et des verres conseillés par des jeunes opticiens compétents\n.service rapide.\nLes garanties sont intéressantes.\nLe magasin est tres bien agencé\nJe recommande\n\n(Translated by Google)\nThe welcome was pleasant, and the selection of frames and lenses was recommended by knowledgeable young opticians.\n\nFast service.\n\nThe warranties are attractive.\n\nThe store is very well laid out.\nI recommend it.",
-     "date": "2026-08-03"
     }
    ],
    "totaux": {
-    "avis": 38,
+    "avis": 40,
     "examens": 47,
     "impressions": null,
     "impressions_depuis": null
@@ -1500,7 +1506,7 @@
    ],
    "totaux": {
     "avis": 67,
-    "examens": 31,
+    "examens": 32,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1588,7 +1594,7 @@
    ],
    "totaux": {
     "avis": 31,
-    "examens": 54,
+    "examens": 55,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2389,9 +2395,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
+    "demandes": 3,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -2807,8 +2813,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
    }
@@ -3643,8 +3649,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 1,
     "sources": "avis + lyleoo"
    }
@@ -4890,15 +4896,15 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 243,
+    "avis_cumules": 244,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 4,
+    "soumis": 4,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
@@ -6985,8 +6991,8 @@
     "avis_cumules": 64,
     "faces": 0,
     "branches": 0,
-    "goodies": 0,
-    "impressions": 0,
+    "goodies": 2,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -7405,8 +7411,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo"
    }
@@ -9070,9 +9076,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 6,
+    "avis_cumules": 7,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -10331,8 +10337,8 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
    }
@@ -10749,9 +10755,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -11160,9 +11166,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 3,
     "note": 5,
-    "avis_cumules": 38,
+    "avis_cumules": 40,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -11585,9 +11591,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 1,
+    "demandes": 4,
+    "soumis": 3,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -14093,9 +14099,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -14922,9 +14928,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 83,
+    "avis_cumules": 84,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15340,9 +15346,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 280,
+    "avis_cumules": 281,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15758,9 +15764,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 244,
+    "avis_cumules": 245,
     "faces": null,
     "branches": null,
     "goodies": null,
