@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:00:03",
+ "generated_at": "2026-12-10T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -84,7 +84,7 @@
     }
    ],
    "totaux": {
-    "avis": 207,
+    "avis": 208,
     "examens": null,
     "impressions": 111,
     "impressions_depuis": "2026-01-01"
@@ -96,6 +96,12 @@
    "enseigne": "ATOL",
    "ville": "BOULAZAC",
    "derniers_avis": [
+    {
+     "auteur": "Alexandre Jasick",
+     "note": 5,
+     "texte": "(Translated by Google) Very professional, attentive staff and good advice.\n\n(Original)\nTrès professionnel, personnel à l’écoute et de bons conseils.",
+     "date": "2026-12-10"
+    },
     {
      "auteur": "Alexandre Liesse",
      "note": 5,
@@ -119,12 +125,6 @@
      "note": 5,
      "texte": "(Translated by Google) Thank you Clémence for your patience, professionalism and kindness.\n\n(Original)\nMerci Clémence de votre patience, de votre professionnalisme et de votre gentillesse .",
      "date": "2026-11-30"
-    },
-    {
-     "auteur": "Agnes Lambert",
-     "note": 5,
-     "texte": "(Translated by Google) A team of professionals, thank you so much Quentin for the advice, I am really very satisfied.\n\n(Original)\nUne équipe de professionnels merci beaucoup Quentin pour les conseils je suis vraiment très satisfaite",
-     "date": "2026-11-28"
     }
    ],
    "totaux": {
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 281,
+    "avis": 282,
     "examens": 83,
     "impressions": 36,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 217,
+    "avis": 218,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -465,8 +465,8 @@
     }
    ],
    "totaux": {
-    "avis": 245,
-    "examens": 10,
+    "avis": 249,
+    "examens": 12,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -636,7 +636,7 @@
     }
    ],
    "totaux": {
-    "avis": 165,
+    "avis": 166,
     "examens": 19,
     "impressions": 73,
     "impressions_depuis": "2026-01-01"
@@ -851,7 +851,7 @@
    ],
    "totaux": {
     "avis": 43,
-    "examens": 8,
+    "examens": 9,
     "impressions": 49,
     "impressions_depuis": "2026-01-01"
    }
@@ -934,7 +934,7 @@
    ],
    "totaux": {
     "avis": 66,
-    "examens": 53,
+    "examens": 54,
     "impressions": 116,
     "impressions_depuis": "2026-01-01"
    }
@@ -1110,7 +1110,7 @@
    ],
    "totaux": {
     "avis": 15,
-    "examens": 15,
+    "examens": 18,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1462,7 +1462,7 @@
    ],
    "totaux": {
     "avis": 137,
-    "examens": 13,
+    "examens": 14,
     "impressions": 118,
     "impressions_depuis": "2026-01-01"
    }
@@ -2395,8 +2395,8 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 3,
-    "soumis": 1,
+    "demandes": 4,
+    "soumis": 2,
     "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
@@ -4905,7 +4905,7 @@
     "impressions": 0,
     "demandes": 4,
     "soumis": 4,
-    "valides": 1,
+    "valides": 4,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -5321,9 +5321,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 3,
+    "soumis": 2,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -7413,7 +7413,7 @@
     "impressions": null,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -8665,9 +8665,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 1,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -13256,9 +13256,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 165,
+    "avis_cumules": 166,
     "faces": 1,
     "branches": 1,
     "goodies": 0,
@@ -14517,9 +14517,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -15346,9 +15346,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 281,
+    "avis_cumules": 282,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15764,16 +15764,16 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 5,
     "note": 4.9,
-    "avis_cumules": 245,
+    "avis_cumules": 249,
     "faces": null,
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 2,
+    "soumis": 2,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -16424,9 +16424,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 207,
+    "avis_cumules": 208,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -16666,9 +16666,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 217,
+    "avis_cumules": 218,
     "faces": null,
     "branches": null,
     "goodies": null,
