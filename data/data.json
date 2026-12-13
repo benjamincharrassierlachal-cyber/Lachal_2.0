@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:00:03",
+ "generated_at": "2026-12-13T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -97,6 +97,12 @@
    "ville": "BOULAZAC",
    "derniers_avis": [
     {
+     "auteur": "Cécilia G",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent welcome, good advice and speed.\n\n(Original)\nTrès bon accueil, bons conseils et rapidité.",
+     "date": "2026-12-12"
+    },
+    {
      "auteur": "Alexandre Jasick",
      "note": 5,
      "texte": "(Translated by Google) Very professional, attentive staff and good advice.\n\n(Original)\nTrès professionnel, personnel à l’écoute et de bons conseils.",
@@ -119,16 +125,10 @@
      "note": 5,
      "texte": "(Translated by Google) Attentive and welcoming professionals who offer excellent advice. I highly recommend them.\n\n(Original)\nDes professionnels à l’écoute, accueillant avec des conseils de qualité. Je recommande vivement",
      "date": "2026-12-07"
-    },
-    {
-     "auteur": "laurence casabonne",
-     "note": 5,
-     "texte": "(Translated by Google) Thank you Clémence for your patience, professionalism and kindness.\n\n(Original)\nMerci Clémence de votre patience, de votre professionnalisme et de votre gentillesse .",
-     "date": "2026-11-30"
     }
    ],
    "totaux": {
-    "avis": 245,
+    "avis": 247,
     "examens": 58,
     "impressions": 295,
     "impressions_depuis": "2026-01-01"
@@ -387,9 +387,9 @@
     }
    ],
    "totaux": {
-    "avis": 285,
+    "avis": 289,
     "examens": 83,
-    "impressions": 36,
+    "impressions": 39,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -399,6 +399,11 @@
    "enseigne": "GENERALE D'OPTIQUE",
    "ville": "BRETENOUX",
    "derniers_avis": [
+    {
+     "auteur": "wilfried veltz",
+     "note": 5,
+     "texte": "Un accueil excellent et une équipe vraiment à l’écoute de ses clients ! Nous avons été très bien accompagnés tout au long de notre expérience. Un grand merci tout particulièrement à André pour sa disponibilité, ses précieux conseils, son …"
+    },
     {
      "auteur": "Deborah Noel reling",
      "note": 5,
@@ -418,11 +423,6 @@
      "auteur": "Pétula Lombard",
      "note": 5,
      "texte": "Bel accueil. André est un très bon professionnel, patient, très présent, agréable et très à propos. L'accompagnement a pris beaucoup de temps...sans pour autant altérer sa disponibilité …"
-    },
-    {
-     "auteur": "Rose Chouchou",
-     "note": 5,
-     "texte": "Un très bon accueil. Très professionnel et très courtois. Une bonne adresse a recommander. Je suis ravie du traitement de mon dossier. Bonne continuation."
     }
    ],
    "totaux": {
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 253,
+    "avis": 254,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -477,6 +477,12 @@
    "enseigne": "LACHAL OPTICIEN",
    "ville": "HAUTEFORT",
    "derniers_avis": [
+    {
+     "auteur": "Odile Ligeois",
+     "note": 5,
+     "texte": "(Translated by Google) It's always a pleasure to pick up a new pair of glasses. I just went there today with my mother-in-law. Virgil is as professional and attentive to his customers' needs as ever. Virgil is a true professional; I've been getting my glasses in Hautefort for two years now and I'm never disappointed. Thank you, Virgil!\n\n(Original)\nC’est toujours un plaisir d’aller chercher une nouvelle paire de lunettes. Je viens d’y passer ce jour avec ma belle mère Virgile est toujours aussi professionnel et attentif aux demandes de ses clients. Virgil est un réel professionnel, depuis deux ans je vais chercher mes lunettes à Hautefort et ne suis jamais déçue. Merci Virgil",
+     "date": "2026-12-12"
+    },
     {
      "auteur": "Yvette Lea",
      "note": 5,
@@ -500,16 +506,10 @@
      "note": 5,
      "texte": "(Translated by Google) Proximity and responsiveness, very good contact\n\n(Original)\nproximité et réactivité, très bon contact",
      "date": "2026-11-21"
-    },
-    {
-     "auteur": "benoit fraisse",
-     "note": 5,
-     "texte": "Accueil très sympathique et de très bon conseille j’y reviendrais\n\n(Translated by Google)\nA very friendly welcome and excellent advice, I will definitely return.",
-     "date": "2026-07-28"
     }
    ],
    "totaux": {
-    "avis": 15,
+    "avis": 16,
     "examens": 99,
     "impressions": null,
     "impressions_depuis": null
@@ -852,7 +852,7 @@
    "totaux": {
     "avis": 43,
     "examens": 10,
-    "impressions": 50,
+    "impressions": 51,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -934,7 +934,7 @@
    ],
    "totaux": {
     "avis": 66,
-    "examens": 55,
+    "examens": 56,
     "impressions": 116,
     "impressions_depuis": "2026-01-01"
    }
@@ -1065,9 +1065,9 @@
     }
    ],
    "totaux": {
-    "avis": 64,
+    "avis": 65,
     "examens": 15,
-    "impressions": 81,
+    "impressions": 82,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1166,6 +1166,12 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "J.g. Harms",
+     "note": 5,
+     "texte": "(Translated by Google) This is a very good optician. The staff is very competent, friendly, and helpful.\nI am very happy.\n\n(Original)\nC'est un très bon opticien. Le personnel est très compétent, aimable et serviable.\nJe suis très heureux.",
+     "date": "2026-12-12"
+    },
+    {
      "auteur": "Brigitte Cuvillier",
      "note": 5,
      "texte": "(Translated by Google) Everything is fine\n\n(Original)\nTout va bien",
@@ -1188,16 +1194,10 @@
      "note": 5,
      "texte": "(Translated by Google) Very good opticians\n\n(Original)\nTrès bons opticiens",
      "date": "2026-12-08"
-    },
-    {
-     "auteur": "Valérie Lavergne",
-     "note": 5,
-     "texte": "(Translated by Google) Lohane provided a very warm welcome and tailored advice. Professional service.\nI highly recommend this optician.\n\n(Original)\nTrès bon accueil et conseils adaptés de Lohane.\nPrise en charge professionnelle.\nJe recommande vivement cet opticien.",
-     "date": "2026-12-06"
     }
    ],
    "totaux": {
-    "avis": 42,
+    "avis": 43,
     "examens": 47,
     "impressions": null,
     "impressions_depuis": null
@@ -1331,7 +1331,7 @@
    "totaux": {
     "avis": 53,
     "examens": 9,
-    "impressions": 87,
+    "impressions": 89,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1462,7 +1462,7 @@
    ],
    "totaux": {
     "avis": 137,
-    "examens": 14,
+    "examens": 15,
     "impressions": 118,
     "impressions_depuis": "2026-01-01"
    }
@@ -2395,8 +2395,8 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 5,
-    "soumis": 3,
+    "demandes": 6,
+    "soumis": 4,
     "valides": 3,
     "sources": "avis + lyleoo + oomade"
    }
@@ -4487,7 +4487,7 @@
     "impressions": null,
     "demandes": 2,
     "soumis": 2,
-    "valides": 1,
+    "valides": 2,
     "sources": "avis + lyleoo"
    }
   ],
@@ -4896,16 +4896,16 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 4,
+    "avis_nouveaux": 6,
     "note": 4.9,
-    "avis_cumules": 245,
+    "avis_cumules": 247,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
     "demandes": 5,
     "soumis": 5,
-    "valides": 4,
+    "valides": 5,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -5735,10 +5735,10 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 53,
-    "faces": 0,
+    "faces": 2,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 1,
     "soumis": 1,
     "valides": 1,
@@ -6986,13 +6986,13 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.6,
-    "avis_cumules": 64,
-    "faces": 0,
+    "avis_cumules": 65,
+    "faces": 1,
     "branches": 0,
     "goodies": 2,
-    "impressions": 2,
+    "impressions": 3,
     "demandes": 1,
     "soumis": 1,
     "valides": 0,
@@ -8665,8 +8665,8 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 2,
+    "soumis": 2,
     "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
@@ -11166,9 +11166,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 5,
+    "avis_nouveaux": 6,
     "note": 5,
-    "avis_cumules": 42,
+    "avis_cumules": 43,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -11584,9 +11584,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 0,
-    "note": 4.7,
-    "avis_cumules": 15,
+    "avis_nouveaux": 1,
+    "note": 4.8,
+    "avis_cumules": 16,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -13683,7 +13683,7 @@
     "impressions": null,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -14513,10 +14513,10 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 43,
-    "faces": 1,
+    "faces": 2,
     "branches": 0,
     "goodies": 0,
-    "impressions": 1,
+    "impressions": 2,
     "demandes": 2,
     "soumis": 2,
     "valides": 2,
@@ -15346,13 +15346,13 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 7,
+    "avis_nouveaux": 11,
     "note": 4.9,
-    "avis_cumules": 285,
-    "faces": 0,
+    "avis_cumules": 289,
+    "faces": 3,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 3,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -15764,9 +15764,9 @@
     "semaine": "2026-S50",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "avis_nouveaux": 9,
+    "avis_nouveaux": 10,
     "note": 4.9,
-    "avis_cumules": 253,
+    "avis_cumules": 254,
     "faces": null,
     "branches": null,
     "goodies": null,
