@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:00:03",
+ "generated_at": "2026-12-16T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,12 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Olivier Huez",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent welcome, very professional advice in a friendly atmosphere\n\n(Original)\nTrés bon accueil,  conseils trés pro dans une ambiance sympathique",
+     "date": "2026-12-15"
+    },
+    {
      "auteur": "Francoise Jolibois",
      "note": 5,
      "texte": "(Translated by Google) Excellent service and helpful advice from the entire team.\nPlus, they have a wide selection of glasses.\nI highly recommend them.\n\n(Original)\nTrès bon service ,conseil de toute l' équipe .\nAvec en plus un choix de lunettes important.\nJe recommande à 100%.",
@@ -75,18 +81,12 @@
      "note": 4,
      "texte": "(Translated by Google) Excellent welcome, attentive listening, helpful advice and satisfaction.\n\n(Original)\nTrès bon accueil, écoute, conseils et satisfaction.",
      "date": "2026-12-05"
-    },
-    {
-     "auteur": "Fred Pio",
-     "note": 5,
-     "texte": "(Translated by Google) Excellent welcome, and very good service and advice.\n\n(Original)\nTrès bon accueil, et très bons services et conseils,",
-     "date": "2026-12-04"
     }
    ],
    "totaux": {
-    "avis": 210,
+    "avis": 211,
     "examens": null,
-    "impressions": 115,
+    "impressions": 120,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -96,6 +96,12 @@
    "enseigne": "ATOL",
    "ville": "BOULAZAC",
    "derniers_avis": [
+    {
+     "auteur": "Léna SERVOLLE",
+     "note": 5,
+     "texte": "(Translated by Google) Quentin gave me a very warm welcome. He was very friendly and always had a smile on his face! I highly recommend him.\n\n(Original)\nTrès bien accueilli par Quentin. Très sympathique et toujours avec le sourire ! Je recommande fortement",
+     "date": "2026-12-15"
+    },
     {
      "auteur": "isaltine da silva",
      "note": 5,
@@ -119,18 +125,12 @@
      "note": 5,
      "texte": "(Translated by Google) Professional team and excellent advice\n\n(Original)\nEquipe professionnelle et de très bon conseils",
      "date": "2026-12-08"
-    },
-    {
-     "auteur": "Louise Alain",
-     "note": 5,
-     "texte": "(Translated by Google) Once again, I thank Atol for this wonderful experience where I found exactly what I was looking for among their wide selection of frames.\nI received a very warm welcome from their team, with their smiles and professionalism. I highly recommend this optician! 😊\n\n(Original)\nEncore une fois je remercie Atol pour cette super expérience chez eux ou j’ai trouvé mon bonheur parmi un large choix de montures\nJ’ai été très bien accueillie par leur équipe, avec le sourire et leur professionnalisme je recommande cet opticien mille fois 😊",
-     "date": "2026-12-07"
     }
    ],
    "totaux": {
-    "avis": 248,
+    "avis": 250,
     "examens": 60,
-    "impressions": 295,
+    "impressions": 297,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -174,7 +174,7 @@
    "totaux": {
     "avis": 46,
     "examens": 32,
-    "impressions": 129,
+    "impressions": 131,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 292,
+    "avis": 297,
     "examens": 83,
     "impressions": 39,
     "impressions_depuis": "2026-01-01"
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 255,
+    "avis": 257,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -615,14 +615,14 @@
      "texte": "Accueil très professionnel et chaleureux . Écoute active , disponibilité , patience , sourires etc … en fait , un vrai plaisir à tout point de vue . De plus,  du choix dans les marques et les modèles , des conseils éclairés sur les formes …"
     },
     {
-     "auteur": "marie-géraldine DASI",
-     "note": 5,
-     "texte": "Nous avons été très bien accueillis. Madame Chazotte a pris tout le temps nécessaire pour réaliser un examen de vue complet et approfondi. Elle a su nous conseiller avec beaucoup de professionnalisme dans le choix des montures, en tenant …"
-    },
-    {
      "auteur": "David Lempereur",
      "note": 5,
      "texte": "Je suis entré dans l'échoppe de Marsac sans trop d'espoir\nLes dames qui m'ont accueilli m'ont mis à l'aise et ont réalisé une réparation impossible 😇 …"
+    },
+    {
+     "auteur": "Sylviane Branger",
+     "note": 5,
+     "texte": "Une très belle expérience chez Optique 2000, comme tous les deux ans ! 😊 Toujours un plaisir de venir, avec un accueil au top et de bons conseils. Je repars ravie ! …"
     },
     {
      "auteur": "Henri H F PHOTOS",
@@ -636,9 +636,9 @@
     }
    ],
    "totaux": {
-    "avis": 167,
+    "avis": 168,
     "examens": 19,
-    "impressions": 73,
+    "impressions": 74,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -693,6 +693,12 @@
    "ville": "MONTBRON",
    "derniers_avis": [
     {
+     "auteur": "Marielle Dormoy",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent intervention, I highly recommend it\n\n(Original)\nMagnifique intervention je recommande fortement",
+     "date": "2026-12-15"
+    },
+    {
      "auteur": "anne laurence dubas",
      "note": 5,
      "texte": "(Translated by Google) Always a warm welcome 👍 and incredibly kind, I really appreciate the interactions.\n\n(Original)\nToujours bien reçu 👍 et d'une gentillesse imparable, j'apprécie beaucoup les échanges",
@@ -718,7 +724,7 @@
     }
    ],
    "totaux": {
-    "avis": 7,
+    "avis": 8,
     "examens": 10,
     "impressions": null,
     "impressions_depuis": null
@@ -852,7 +858,7 @@
    "totaux": {
     "avis": 43,
     "examens": 10,
-    "impressions": 51,
+    "impressions": 52,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -873,6 +879,11 @@
      "texte": "Très belle expérience avec Cédric. Sélection de montures adaptées à mon visage et commande de modèles pour essayer sans engagement. Explication de toutes les technologies des verres pour choisir les plus adaptés à mes habitudes et usages en …"
     },
     {
+     "auteur": "Lola Gomes",
+     "note": 5,
+     "texte": "Personnel très accueillant et bienveillant. Venue pour des réparations, le résultat est très satisfaisant et gratuit !"
+    },
+    {
      "auteur": "Anna Michaud",
      "note": 5,
      "texte": "Accueil chaleureux et employés à l'écoute des demandes. Les conseils donnés m'ont bien renseigné sur les démarches. Ainsi, je suis contente d'avoir pris mes lunettes dans cette boutique."
@@ -881,11 +892,6 @@
      "auteur": "Margaux Barus",
      "note": 5,
      "texte": "Très satisfaite de mon passage chez Optic 2000. Un grand merci à toute l’équipe et plus particulièrement à Cédric et Tifany pour leur accueil chaleureux, leur bienveillance et leurs précieux conseils ! À bientôt 😎🤓 …"
-    },
-    {
-     "auteur": "Nicolas Cherifi",
-     "note": 5,
-     "texte": "Nous avons été parfaitement accueilli par une équipe jeune et sympathique pour un simple entretien de lunettes je reviendrai pour devenir client régulier comme quoi de vrais commerçants existent encore"
     }
    ],
    "totaux": {
@@ -935,7 +941,7 @@
    "totaux": {
     "avis": 67,
     "examens": 57,
-    "impressions": 116,
+    "impressions": 119,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1331,7 +1337,7 @@
    "totaux": {
     "avis": 53,
     "examens": 9,
-    "impressions": 89,
+    "impressions": 90,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -2407,10 +2413,10 @@
     "avis_nouveaux": 1,
     "note": 4.8,
     "avis_cumules": 67,
-    "faces": 0,
+    "faces": 3,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 3,
     "demandes": 1,
     "soumis": 0,
     "valides": 1,
@@ -4143,10 +4149,10 @@
     "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 46,
-    "faces": 0,
-    "branches": 0,
+    "faces": 1,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 2,
@@ -5008,13 +5014,13 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 248,
-    "faces": 0,
+    "avis_cumules": 250,
+    "faces": 2,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 2,
     "soumis": 2,
     "valides": 1,
@@ -5879,10 +5885,10 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 53,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -9348,9 +9354,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 7,
+    "avis_cumules": 8,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -13688,13 +13694,13 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 167,
+    "avis_cumules": 168,
     "faces": 0,
     "branches": 0,
-    "goodies": 0,
-    "impressions": 0,
+    "goodies": 1,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -14993,10 +14999,10 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 43,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -15858,9 +15864,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 8,
     "note": 4.9,
-    "avis_cumules": 292,
+    "avis_cumules": 297,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -16292,9 +16298,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 255,
+    "avis_cumules": 257,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -16984,13 +16990,13 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 210,
-    "faces": 0,
-    "branches": 0,
+    "avis_cumules": 211,
+    "faces": 3,
+    "branches": 2,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 5,
     "demandes": null,
     "soumis": null,
     "valides": null,
