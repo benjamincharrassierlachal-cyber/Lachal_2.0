@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:00:03",
+ "generated_at": "2026-12-17T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -130,7 +130,7 @@
    "totaux": {
     "avis": 250,
     "examens": 60,
-    "impressions": 297,
+    "impressions": 299,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -185,6 +185,12 @@
    "ville": "CASTILLONNES",
    "derniers_avis": [
     {
+     "auteur": "laurent pageaux",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent welcome. They listened carefully to our needs and were available to meet them.\n\n(Original)\nExcellent accueil . Bonne écoute des besoins et disponibilité à  la hauteur des besoins.",
+     "date": "2026-12-16"
+    },
+    {
      "auteur": "patrick marquet",
      "note": 5,
      "texte": "(Translated by Google) A warm welcome, a highly skilled technician, boundless patience, total satisfaction. What more could you ask for?\n\n(Original)\nUn accueil chaleureux, une technicienne à la compétence éprouvée,  une patience sans limite, une satisfaction totale. Que demander de plus.",
@@ -207,16 +213,10 @@
      "note": 5,
      "texte": "(Translated by Google) A wide selection of frames, quality lenses, and excellent advice from Elsa, the manager, who is always ready to help. A very convenient local shop.\n\n(Original)\nLarge choix de montures, verres de qualité et de très bons conseils de la part d’Elsa, la responsable, toujours à l’écoute. Un magasin de proximité très pratique.",
      "date": "2026-08-11"
-    },
-    {
-     "auteur": "gerard goupil",
-     "note": 5,
-     "texte": "très bon opticien le prix, le délais ,l'accueil je recommande\n\n(Translated by Google)\nExcellent optician – the price, the wait time, the service – I highly recommend them.",
-     "date": "2026-07-18"
     }
    ],
    "totaux": {
-    "avis": 6,
+    "avis": 7,
     "examens": 13,
     "impressions": null,
     "impressions_depuis": null
@@ -387,9 +387,9 @@
     }
    ],
    "totaux": {
-    "avis": 297,
+    "avis": 299,
     "examens": 83,
-    "impressions": 39,
+    "impressions": 41,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -405,6 +405,11 @@
      "texte": "Un accueil excellent et une équipe vraiment à l’écoute de ses clients ! Nous avons été très bien accompagnés tout au long de notre expérience. Un grand merci tout particulièrement à André pour sa disponibilité, ses précieux conseils, son …"
     },
     {
+     "auteur": "mezil idir",
+     "note": 5,
+     "texte": "Personnel très professionnel et extrêmement sympathique.\nIl ont pris le temps de bien m’expliquer les corrections qu’on m’a prescrit, tout en m’aidant dans le choix de la monture avec énormément de patience. …"
+    },
+    {
      "auteur": "Deborah Noel reling",
      "note": 5,
      "texte": "Je recommande vivement ce magasin de lunettes ! Une équipe vraiment très gentille, accueillante, serviable et surtout très à l’écoute de ses clients. Le personnel est sérieux, professionnel et prend le temps de donner de très bons conseils. On se sent accompagné et bien conseillé du début à la fin. 😊 …"
@@ -418,15 +423,10 @@
      "auteur": "sylvie besson",
      "note": 4,
      "texte": "Très bon accueil et professionnalisme. Je recommande."
-    },
-    {
-     "auteur": "Pétula Lombard",
-     "note": 5,
-     "texte": "Bel accueil. André est un très bon professionnel, patient, très présent, agréable et très à propos. L'accompagnement a pris beaucoup de temps...sans pour autant altérer sa disponibilité …"
     }
    ],
    "totaux": {
-    "avis": 222,
+    "avis": 223,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 257,
+    "avis": 261,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -636,7 +636,7 @@
     }
    ],
    "totaux": {
-    "avis": 168,
+    "avis": 169,
     "examens": 19,
     "impressions": 74,
     "impressions_depuis": "2026-01-01"
@@ -814,7 +814,7 @@
    "totaux": {
     "avis": 86,
     "examens": 32,
-    "impressions": 60,
+    "impressions": 61,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -858,7 +858,7 @@
    "totaux": {
     "avis": 43,
     "examens": 10,
-    "impressions": 52,
+    "impressions": 53,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1040,6 +1040,12 @@
    "ville": "RIBERAC",
    "derniers_avis": [
     {
+     "auteur": "pascal bernier",
+     "note": 5,
+     "texte": "(Translated by Google) Friendly team, good product\n\n(Original)\nEquipe sympa, bon produit",
+     "date": "2026-12-16"
+    },
+    {
      "auteur": "DENOIX PASCAL",
      "note": 5,
      "texte": "(Translated by Google) Thank you to you and your team for your advice and professionalism.\n\n(Original)\nMerci a vous et à votre équipe pour vos conseils est votre professionnalisme",
@@ -1062,16 +1068,10 @@
      "note": 5,
      "texte": "(Translated by Google) Always loyal to your store and especially to Aurélie, who is very welcoming and extremely professional.\nThank you!\n\n(Original)\nToujours fidèles à votre magasin et surtout à Aurelie, très accueillante et hyper professionnelle\nMerci à elle",
      "date": "2026-11-18"
-    },
-    {
-     "auteur": "manon Durand",
-     "note": 5,
-     "texte": "(Translated by Google) A fantastic team! Thank you to Aurélie and Sylvie!\n\n(Original)\nUne équipe au top ! Merci à Aurélie et Sylvie",
-     "date": "2026-11-12"
     }
    ],
    "totaux": {
-    "avis": 65,
+    "avis": 66,
     "examens": 15,
     "impressions": 82,
     "impressions_depuis": "2026-01-01"
@@ -1128,6 +1128,12 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "Lurdes",
+     "note": 4,
+     "texte": "(Translated by Google) Excellent service.\nStaff were attentive to my requests.\n\n(Original)\nTrès bon accueil\nPersonnel à l écoute de  mes demandes",
+     "date": "2026-12-16"
+    },
+    {
      "auteur": "Quentin Hayot",
      "note": 5,
      "texte": "(Translated by Google) Thank you so much for the express troubleshooting!\n\n(Original)\nMerci beaucoup pour le dépannage express !",
@@ -1150,16 +1156,10 @@
      "note": 5,
      "texte": "(Translated by Google) Friendly welcome, good selection of frames, and professionalism from both staff members. I highly recommend them.\n\n(Original)\nBon accueil , choix de montures , professionnalisme des 2 personnes.  Je recommande vivement",
      "date": "2026-11-26"
-    },
-    {
-     "auteur": "lilian boiron",
-     "note": 5,
-     "texte": "(Translated by Google) Very good experience\n\n(Original)\nTrès bonne expérience",
-     "date": "2026-11-21"
     }
    ],
    "totaux": {
-    "avis": 49,
+    "avis": 50,
     "examens": 65,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
@@ -1171,6 +1171,12 @@
    "enseigne": "ATOL",
    "ville": "SOUILLAC",
    "derniers_avis": [
+    {
+     "auteur": "aurélien perrot",
+     "note": 5,
+     "texte": "(Translated by Google) A pleasant, caring team that offers excellent advice to its clients. Thank you.\n\n(Original)\nUne équipe agréable , bienveillante et de bons conseils avec ses clients. En vous remerciant",
+     "date": "2026-12-16"
+    },
     {
      "auteur": "J.g. Harms",
      "note": 5,
@@ -1194,16 +1200,10 @@
      "note": 5,
      "texte": "(Translated by Google) Very attentive and offered good advice\n\n(Original)\nTrès à l’écoute et de bons conseils",
      "date": "2026-12-08"
-    },
-    {
-     "auteur": "Fabienne Betaille",
-     "note": 5,
-     "texte": "(Translated by Google) Very good opticians\n\n(Original)\nTrès bons opticiens",
-     "date": "2026-12-08"
     }
    ],
    "totaux": {
-    "avis": 43,
+    "avis": 44,
     "examens": 47,
     "impressions": null,
     "impressions_depuis": null
@@ -1337,7 +1337,7 @@
    "totaux": {
     "avis": 53,
     "examens": 9,
-    "impressions": 90,
+    "impressions": 91,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -5017,10 +5017,10 @@
     "avis_nouveaux": 3,
     "note": 4.9,
     "avis_cumules": 250,
-    "faces": 2,
-    "branches": 0,
+    "faces": 3,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 2,
+    "impressions": 4,
     "demandes": 2,
     "soumis": 2,
     "valides": 1,
@@ -5885,10 +5885,10 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 53,
-    "faces": 1,
+    "faces": 2,
     "branches": 0,
     "goodies": 0,
-    "impressions": 1,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -7184,9 +7184,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.6,
-    "avis_cumules": 65,
+    "avis_cumules": 66,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -10656,9 +10656,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 49,
+    "avis_cumules": 50,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -11524,9 +11524,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 43,
+    "avis_cumules": 44,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -12826,9 +12826,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 6,
+    "avis_cumules": 7,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -13694,9 +13694,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 168,
+    "avis_cumules": 169,
     "faces": 0,
     "branches": 0,
     "goodies": 1,
@@ -14999,10 +14999,10 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 43,
-    "faces": 1,
+    "faces": 2,
     "branches": 0,
     "goodies": 0,
-    "impressions": 1,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -15433,10 +15433,10 @@
     "avis_nouveaux": 1,
     "note": 4.8,
     "avis_cumules": 86,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -15864,13 +15864,13 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 8,
+    "avis_nouveaux": 10,
     "note": 4.9,
-    "avis_cumules": 297,
+    "avis_cumules": 299,
     "faces": 0,
-    "branches": 0,
+    "branches": 2,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -16298,9 +16298,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 7,
     "note": 4.9,
-    "avis_cumules": 257,
+    "avis_cumules": 261,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -17248,9 +17248,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 222,
+    "avis_cumules": 223,
     "faces": null,
     "branches": null,
     "goodies": null,
