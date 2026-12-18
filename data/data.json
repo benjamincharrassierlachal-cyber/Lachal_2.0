@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:00:03",
+ "generated_at": "2026-12-18T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -86,7 +86,7 @@
    "totaux": {
     "avis": 211,
     "examens": null,
-    "impressions": 120,
+    "impressions": 124,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -130,7 +130,7 @@
    "totaux": {
     "avis": 250,
     "examens": 60,
-    "impressions": 299,
+    "impressions": 301,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -185,7 +185,7 @@
    "ville": "CASTILLONNES",
    "derniers_avis": [
     {
-     "auteur": "laurent pageaux",
+     "auteur": "anonymous",
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome. They listened carefully to our needs and were available to meet them.\n\n(Original)\nExcellent accueil . Bonne écoute des besoins et disponibilité à  la hauteur des besoins.",
      "date": "2026-12-16"
@@ -216,7 +216,7 @@
     }
    ],
    "totaux": {
-    "avis": 7,
+    "avis": 6,
     "examens": 13,
     "impressions": null,
     "impressions_depuis": null
@@ -361,11 +361,6 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
-     "auteur": "Carine Basso",
-     "note": 5,
-     "texte": "Un grand merci à toute l’équipe pour son accueil et sa gentillesse ! Après avoir perdu une branche de mes lunettes, ils font le nécessaire pour m’en trouver une de remplacement pour que je puisse repartir avec mes lunettes. Un vrai sens du …"
-    },
-    {
      "auteur": "Ken Banks",
      "note": 5,
      "texte": "Cette boutique est magnifique. Le personnel est attentif, professionnel, bienveillant et toujours ravi d'aider. Tout le monde a à cœur d'offrir une excellente expérience client. Mon épouse et moi nous y sommes rendus à plusieurs reprises …"
@@ -374,6 +369,11 @@
      "auteur": "Emma Fait",
      "note": 5,
      "texte": "Très bon accueil, une équipe agréable et à l’écoute. J’ai reçu de très bons conseils et j’ai particulièrement apprécié leur réactivité. Une très bonne expérience, je recommande sans hésiter !"
+    },
+    {
+     "auteur": "Carine Basso",
+     "note": 5,
+     "texte": "Un grand merci à toute l’équipe pour son accueil et sa gentillesse ! Après avoir perdu une branche de mes lunettes, ils font le nécessaire pour m’en trouver une de remplacement pour que je puisse repartir avec mes lunettes. Un vrai sens du …"
     },
     {
      "auteur": "jean-jacques lebacq",
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 299,
+    "avis": 302,
     "examens": 83,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 261,
+    "avis": 264,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -636,7 +636,7 @@
     }
    ],
    "totaux": {
-    "avis": 169,
+    "avis": 170,
     "examens": 19,
     "impressions": 74,
     "impressions_depuis": "2026-01-01"
@@ -5017,10 +5017,10 @@
     "avis_nouveaux": 3,
     "note": 4.9,
     "avis_cumules": 250,
-    "faces": 3,
+    "faces": 5,
     "branches": 1,
     "goodies": 0,
-    "impressions": 4,
+    "impressions": 6,
     "demandes": 2,
     "soumis": 2,
     "valides": 1,
@@ -12826,9 +12826,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 0,
     "note": 5,
-    "avis_cumules": 7,
+    "avis_cumules": 6,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -13694,9 +13694,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 169,
+    "avis_cumules": 170,
     "faces": 0,
     "branches": 0,
     "goodies": 1,
@@ -15864,9 +15864,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 10,
-    "note": 4.9,
-    "avis_cumules": 299,
+    "avis_nouveaux": 13,
+    "note": 5,
+    "avis_cumules": 302,
     "faces": 0,
     "branches": 2,
     "goodies": 0,
@@ -16298,9 +16298,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 7,
+    "avis_nouveaux": 10,
     "note": 4.9,
-    "avis_cumules": 261,
+    "avis_cumules": 264,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -16993,10 +16993,10 @@
     "avis_nouveaux": 1,
     "note": 4.9,
     "avis_cumules": 211,
-    "faces": 3,
-    "branches": 2,
+    "faces": 4,
+    "branches": 5,
     "goodies": 0,
-    "impressions": 5,
+    "impressions": 9,
     "demandes": null,
     "soumis": null,
     "valides": null,
