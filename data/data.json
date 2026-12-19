@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:00:03",
+ "generated_at": "2026-12-19T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,18 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Mike Odin",
+     "note": 5,
+     "texte": "Écoute, conseils, rapidité, qualité, je suis client depuis 2024 et j’ai toujours été très satisfait des produits et services ATOL à Bergerac centre. Un grand merci à Emilie qui m’a dépanné d’une monture le temps de remplacer définitivement celle que j’avais cassée, son professionnalisme, sa patience et son aménité sont vraiment remarquables.\n\n(Translated by Google)\nAttentive listening, expert advice, speed, and quality: I've been a customer since 2024 and have always been very satisfied with ATOL's products and services in Bergerac city center. A huge thank you to Emilie, who lent me a frame while I waited to permanently replace the one I had broken; her professionalism, patience, and kindness are truly remarkable.",
+     "date": "2026-12-19"
+    },
+    {
+     "auteur": "tiffany Gao",
+     "note": 5,
+     "texte": "Très Bonne expérience ! Conseillers agréables et professionnels et lunettes prêtes extrêmement vite ! Un beau choix de montures, je recommande ❤️\n\n(Translated by Google)\nExcellent experience! Friendly and professional staff, and glasses ready extremely quickly! A great selection of frames, I highly recommend it ❤️",
+     "date": "2026-12-17"
+    },
+    {
      "auteur": "Olivier Huez",
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome, very professional advice in a friendly atmosphere\n\n(Original)\nTrés bon accueil,  conseils trés pro dans une ambiance sympathique",
@@ -69,22 +81,10 @@
      "note": 5,
      "texte": "(Translated by Google) Professional and reliable\n\n(Original)\nProfessionnel et sérieux",
      "date": "2026-12-10"
-    },
-    {
-     "auteur": "Muriel barraud",
-     "note": 5,
-     "texte": "(Translated by Google) Hello\nI wanted to say how much I appreciated being pampered during my visit to your store.\n\nI received a kind message from Émilie letting me know that I was entitled to a free eye exam.\nWithout this message, I would have had to wait even longer… as I didn't have an appointment with an ophthalmologist.\nÉmilie then conducted a thorough examination of my vision, which had changed. Without rushing me, she directed me to the MEDADOM consultation, which I found very appropriate.\nFor choosing the lenses and frames, I was also fortunate to have a kind and expert professional who advised me.\nI now have glasses that suit me perfectly, both for my vision and for their aesthetic appeal (people tell me so, and smile at me).\nI sincerely thank Émilie for this special moment; buying eyeglasses is a significant decision.\nHave a good day.\n\n(Original)\nBonjour\nJ’aimerais dire combien j’ai apprécié être «choyée » lors de ma venue dans votre magasin.\nJ’avais reçu un gentil message de Émilie me disant qu’un contrôle de la vue m’était offert.\nSans ce message j’aurai encore attendu …. N’ayant pas de rdv chez un ophtalmologue\nÉmilie a donc procédé à un examen poussé de ma vue qui avait changé, sans me brusquée elle m’a dirigée vers la consultation MEDADOM que j’ai trouvée très appropriée\nPour le choix des verres et des montures j’ai là aussi eu la chance d’avoir une professionnelle douce et experte qui m’a conseillée\nJ’ai maintenant des lunettes qui me vont bien tant pour ma vue que pour le côté esthétique (on me le dit, et on me fait des sourires)\nJe remercie sincèrement Émilie pour ce moment privilégié, acheter des lunettes de vue ce n’est pas anodin\nBonne journée",
-     "date": "2026-12-04"
-    },
-    {
-     "auteur": "alain borde",
-     "note": 4,
-     "texte": "(Translated by Google) Excellent welcome, attentive listening, helpful advice and satisfaction.\n\n(Original)\nTrès bon accueil, écoute, conseils et satisfaction.",
-     "date": "2026-12-05"
     }
    ],
    "totaux": {
-    "avis": 211,
+    "avis": 213,
     "examens": null,
     "impressions": 124,
     "impressions_depuis": "2026-01-01"
@@ -130,7 +130,7 @@
    "totaux": {
     "avis": 250,
     "examens": 60,
-    "impressions": 301,
+    "impressions": 305,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -185,7 +185,13 @@
    "ville": "CASTILLONNES",
    "derniers_avis": [
     {
-     "auteur": "anonymous",
+     "auteur": "Laurence ROUCHAUD",
+     "note": 5,
+     "texte": "Service et accueil de qualité.\n\n(Translated by Google)\nExcellent service and welcome.",
+     "date": "2026-12-17"
+    },
+    {
+     "auteur": "laurent pageaux",
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome. They listened carefully to our needs and were available to meet them.\n\n(Original)\nExcellent accueil . Bonne écoute des besoins et disponibilité à  la hauteur des besoins.",
      "date": "2026-12-16"
@@ -207,16 +213,10 @@
      "note": 5,
      "texte": "(Translated by Google) A fantastic visit to the boutique where Elsa answered my questions and met my expectations with tact and professionalism. Her invaluable advice helped me find THE perfect pair. I highly recommend it!\n\n(Original)\nUn super passage dans la boutique où Elsa a su répondre à mes questions et mes attentes avec délicatesse et professionnalisme. Ses précieux conseils m’ont permis de trouver LA paire. Je recommande vivement!",
      "date": "2026-08-11"
-    },
-    {
-     "auteur": "Léona ROQUES",
-     "note": 5,
-     "texte": "(Translated by Google) A wide selection of frames, quality lenses, and excellent advice from Elsa, the manager, who is always ready to help. A very convenient local shop.\n\n(Original)\nLarge choix de montures, verres de qualité et de très bons conseils de la part d’Elsa, la responsable, toujours à l’écoute. Un magasin de proximité très pratique.",
-     "date": "2026-08-11"
     }
    ],
    "totaux": {
-    "avis": 6,
+    "avis": 8,
     "examens": 13,
     "impressions": null,
     "impressions_depuis": null
@@ -273,6 +273,12 @@
    "ville": "EXCIDEUIL",
    "derniers_avis": [
     {
+     "auteur": "Deborah LAVERNY LOUIS",
+     "note": 5,
+     "texte": "Parking très accessible, très bon conseil, vendeur compétent, produit vite reçu ; je recommande 👍\n\n(Translated by Google)\nVery accessible parking, excellent advice, knowledgeable salesperson, product received quickly; I recommend 👍",
+     "date": "2026-12-19"
+    },
+    {
      "auteur": "David Bouche",
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome and advice\n\n(Original)\nAccueil et conseil parfaits",
@@ -295,16 +301,10 @@
      "note": 5,
      "texte": "(Translated by Google) Warm welcome! He fixed my glasses in a flash. A big thank you!\n\n(Original)\nAccueil chaleureux ! M'a réparé mes lunettes en un clin d'œil. Un grand merci !",
      "date": "2026-11-28"
-    },
-    {
-     "auteur": "Valerie Riera",
-     "note": 5,
-     "texte": "Super service ,",
-     "date": "2026-10-23"
     }
    ],
    "totaux": {
-    "avis": 38,
+    "avis": 39,
     "examens": 7,
     "impressions": null,
     "impressions_depuis": null
@@ -316,6 +316,12 @@
    "enseigne": "ATOL",
    "ville": "GLANDON",
    "derniers_avis": [
+    {
+     "auteur": "Anne-Véronique Ratineau",
+     "note": 5,
+     "texte": "Un accueil toujours très agréable !\n\n(Translated by Google)\nA very pleasant welcome as always!",
+     "date": "2026-12-18"
+    },
     {
      "auteur": "Catherine L'official",
      "note": 5,
@@ -339,16 +345,10 @@
      "note": 5,
      "texte": "(Translated by Google) I wanted to thank you for your kindness, your warm welcome, and your responsiveness. Everything went perfectly, with the equipment delivered very quickly. It's always a pleasure to encounter such serious and pleasant professionals. Thank you again, and I look forward to working with you again! 😊\n\n(Original)\nJe tenais à vous remercier pour votre gentillesse, votre accueil et votre réactivité. Tout s’est parfaitement déroulé, avec une livraison du matériel vraiment rapide. C’est toujours un plaisir de tomber sur des professionnels aussi sérieux et agréables. Encore merci à vous et au plaisir ! 😊",
      "date": "2026-11-24"
-    },
-    {
-     "auteur": "Elise Viel",
-     "note": 5,
-     "texte": "(Translated by Google) Quick and efficient!\n\n(Original)\nRapide et efficace !",
-     "date": "2026-11-24"
     }
    ],
    "totaux": {
-    "avis": 45,
+    "avis": 46,
     "examens": 13,
     "impressions": null,
     "impressions_depuis": null
@@ -405,6 +405,11 @@
      "texte": "Un accueil excellent et une équipe vraiment à l’écoute de ses clients ! Nous avons été très bien accompagnés tout au long de notre expérience. Un grand merci tout particulièrement à André pour sa disponibilité, ses précieux conseils, son …"
     },
     {
+     "auteur": "Abbie Young",
+     "note": 5,
+     "texte": "Excellent service chez General Optique ! L’équipe est très accueillante, professionnelle et vraiment à l’écoute. Mes lunettes sont arrivées très rapidement, ce qui a été un vrai plus ! Elles n’étaient pas tout à fait adaptées au départ, …"
+    },
+    {
      "auteur": "mezil idir",
      "note": 5,
      "texte": "Personnel très professionnel et extrêmement sympathique.\nIl ont pris le temps de bien m’expliquer les corrections qu’on m’a prescrit, tout en m’aidant dans le choix de la monture avec énormément de patience. …"
@@ -418,15 +423,10 @@
      "auteur": "Isabelle HAAS",
      "note": 5,
      "texte": "Accueil, polis, écoute et disponibilité. Rien à dire. Cela n'est pas le cas partout. Il faut savoir dire les choses positives et non pas que le négatif. C'est trés agréable. Merci à l'équipe."
-    },
-    {
-     "auteur": "sylvie besson",
-     "note": 4,
-     "texte": "Très bon accueil et professionnalisme. Je recommande."
     }
    ],
    "totaux": {
-    "avis": 223,
+    "avis": 224,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -895,7 +895,7 @@
     }
    ],
    "totaux": {
-    "avis": 139,
+    "avis": 140,
     "examens": 7,
     "impressions": null,
     "impressions_depuis": null
@@ -1027,7 +1027,7 @@
     }
    ],
    "totaux": {
-    "avis": 29,
+    "avis": 30,
     "examens": 25,
     "impressions": null,
     "impressions_depuis": null
@@ -1128,6 +1128,24 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "O2",
+     "note": 5,
+     "texte": "(Translated by Google) Professional and lovely! If you need genuine advice and someone who takes the time to find what suits you best, look here ;)\n\n(Original)\nProfessionnelles et adorables ! Si vous avez besoin de vrais conseils et de quelqu'un qui prend le temps de trouver ce qui vous convient le mieux, regardez par ici ;)",
+     "date": "2026-12-18"
+    },
+    {
+     "auteur": "Dumitra CHIRCIU",
+     "note": 5,
+     "texte": "(Translated by Google) Excellent service, very well received.\n\n(Original)\nTrès bien reçu, service impeccable.",
+     "date": "2026-12-18"
+    },
+    {
+     "auteur": "Nadine Labialle",
+     "note": 5,
+     "texte": "(Translated by Google) Thank you again for your patience, your kindness and your good advice for my elderly mother.\n\n(Original)\nMerci encore pour votre patiente, votre gentillesse et vos bons conseils pour ma maman âgée.",
+     "date": "2026-12-17"
+    },
+    {
      "auteur": "Lurdes",
      "note": 4,
      "texte": "(Translated by Google) Excellent service.\nStaff were attentive to my requests.\n\n(Original)\nTrès bon accueil\nPersonnel à l écoute de  mes demandes",
@@ -1138,28 +1156,10 @@
      "note": 5,
      "texte": "(Translated by Google) Thank you so much for the express troubleshooting!\n\n(Original)\nMerci beaucoup pour le dépannage express !",
      "date": "2026-12-04"
-    },
-    {
-     "auteur": "Françoise BARRES",
-     "note": 5,
-     "texte": "(Translated by Google) Professional, attentive, patient, and humorous service... a wide variety of eyeglass styles.\nI recommend them.\n\n(Original)\nAccueil professionnel, à l'écoute, avec patience et humour..nombreux styles de lunettes\nJe recommande",
-     "date": "2026-12-03"
-    },
-    {
-     "auteur": "Nathalie MARTIN",
-     "note": 5,
-     "texte": "(Translated by Google) Highly competent team. They resolved in 10 minutes a problem that another optician hadn't been able to solve in a month.\n\nI recommend them 100%.\nThank you.\n\n(Original)\nÉquipe très compétente.  Elles ont réglées en 10mn un problème qu’un autre opticien n’avait pas réussi à résoudre en 1 mois.\nJe recommande à 100%.\nMerci",
-     "date": "2026-11-28"
-    },
-    {
-     "auteur": "corinne montali",
-     "note": 5,
-     "texte": "(Translated by Google) Friendly welcome, good selection of frames, and professionalism from both staff members. I highly recommend them.\n\n(Original)\nBon accueil , choix de montures , professionnalisme des 2 personnes.  Je recommande vivement",
-     "date": "2026-11-26"
     }
    ],
    "totaux": {
-    "avis": 50,
+    "avis": 53,
     "examens": 65,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
@@ -1392,6 +1392,18 @@
    "ville": "SAINT-ASTIER",
    "derniers_avis": [
     {
+     "auteur": "Marie Huguette",
+     "note": 4,
+     "texte": "Personnel très agréable et très compétent\n\n(Translated by Google)\nVery pleasant and highly competent staff",
+     "date": "2026-12-17"
+    },
+    {
+     "auteur": "Patrick Decanton",
+     "note": 5,
+     "texte": "Je suis client depuis plus de 15 ans et je suis pleinement satisfait. Je viens juste de renouveler mes lunettes et je remercie l'équipe pour leurs précieux conseils. Je recommande donc.\n\n(Translated by Google)\nI've been a customer for over 15 years and I'm completely satisfied. I just got new glasses and I thank the team for their invaluable advice. I highly recommend them.",
+     "date": "2026-12-17"
+    },
+    {
      "auteur": "Didier Vial",
      "note": 5,
      "texte": "(Translated by Google) Impeccable service and very satisfied with the professionalism of the staff.\n\n(Original)\nAccueil impeccable et très satisfait du professionnalisme des employées",
@@ -1408,22 +1420,10 @@
      "note": 5,
      "texte": "(Translated by Google) A customer of the Opticians of Lachal StAstier team for ten years, especially Armelle,\n\n-initially for the excellent value for money after comparing several options,\n\n-then for the warm welcome, help with choices, advice on progressive lenses...\nIn addition to being a local business, I was once again completely satisfied... I will return and\n\nI highly recommend them.\n\n(Original)\nClient depuis dix ans de l'équipe Opticiens de Lachal StAstier, en particulier Armelle,\n-au début pour Rapport Qualité/Prix après plusieurs Comparaisons,\n-puis pour Qualité Accueil, Aide aux choix, Conseils sur \"progressifs\"...\nEn plus de Commerçant local j'ai encore une fois trouvé pleine Satisfaction... je reviendrai et\nJe recommande",
      "date": "2026-11-19"
-    },
-    {
-     "auteur": "Jacqueline CORPS BOISSAVIE",
-     "note": 5,
-     "texte": "(Translated by Google) I received a very warm welcome; the staff provided excellent explanations. The equipment was entirely satisfactory.\nThank you.\n\n(Original)\ntrès bien reçue, personnel donne beaucoup d explications.\néquipement entièrement satisfaisant.\nmerci",
-     "date": "2026-11-14"
-    },
-    {
-     "auteur": "Tatiana Boisseleau",
-     "note": 5,
-     "texte": "(Translated by Google) Temporarily located in the square, but this in no way hinders the warm welcome and the time given to customers. Thank you again for that and for listening.\n\n(Original)\nTemporairement installée sur la place,mais cela n'empêche en rien l'accueil et le temps accordée à la clientèle. Encore merci pour cela et votre écoute.",
-     "date": "2026-11-12"
     }
    ],
    "totaux": {
-    "avis": 60,
+    "avis": 62,
     "examens": 8,
     "impressions": 57,
     "impressions_depuis": "2026-01-01"
@@ -1511,7 +1511,7 @@
     }
    ],
    "totaux": {
-    "avis": 68,
+    "avis": 69,
     "examens": 32,
     "impressions": null,
     "impressions_depuis": null
@@ -2844,9 +2844,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 45,
+    "avis_cumules": 46,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -3278,9 +3278,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 38,
+    "avis_cumules": 39,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -5017,10 +5017,10 @@
     "avis_nouveaux": 3,
     "note": 4.9,
     "avis_cumules": 250,
-    "faces": 5,
-    "branches": 1,
+    "faces": 6,
+    "branches": 4,
     "goodies": 0,
-    "impressions": 6,
+    "impressions": 10,
     "demandes": 2,
     "soumis": 2,
     "valides": 1,
@@ -7618,9 +7618,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.7,
-    "avis_cumules": 68,
+    "avis_cumules": 69,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -10222,9 +10222,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.7,
-    "avis_cumules": 60,
+    "avis_cumules": 62,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -10656,9 +10656,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 50,
+    "avis_cumules": 53,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -12826,9 +12826,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 5,
-    "avis_cumules": 6,
+    "avis_cumules": 8,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -14128,9 +14128,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 139,
+    "avis_cumules": 140,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -14562,9 +14562,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.7,
-    "avis_cumules": 29,
+    "avis_cumules": 30,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -16990,9 +16990,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 211,
+    "avis_cumules": 213,
     "faces": 4,
     "branches": 5,
     "goodies": 0,
@@ -17248,9 +17248,9 @@
     "semaine": "2026-S51",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 223,
+    "avis_cumules": 224,
     "faces": null,
     "branches": null,
     "goodies": null,
