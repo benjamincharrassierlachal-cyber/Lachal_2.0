@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:00:03",
+ "generated_at": "2026-12-23T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,18 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Virginie Rode",
+     "note": 5,
+     "texte": "Opticiens excellent\nAccueillant toujours à l’écoute et de mon conseil\nTout le personnel est super\n\n(Translated by Google)\nExcellent opticians. Always welcoming, attentive, and helpful with my advice. All the staff are great.",
+     "date": "2026-12-22"
+    },
+    {
+     "auteur": "Marie Laluque",
+     "note": 5,
+     "texte": "Réparation ultra rapide de mes lunettes.\n\n(Translated by Google)\nMy glasses were repaired extremely quickly.",
+     "date": "2026-12-22"
+    },
+    {
      "auteur": "florence métin",
      "note": 5,
      "texte": "Très aimable et serviable.\nMerci\n\n(Translated by Google)\nVery kind and helpful.\nThank you.",
@@ -69,22 +81,10 @@
      "note": 5,
      "texte": "Écoute, conseils, rapidité, qualité, je suis client depuis 2024 et j’ai toujours été très satisfait des produits et services ATOL à Bergerac centre. Un grand merci à Emilie qui m’a dépanné d’une monture le temps de remplacer définitivement celle que j’avais cassée, son professionnalisme, sa patience et son aménité sont vraiment remarquables.\n\n(Translated by Google)\nAttentive listening, expert advice, speed, and quality: I've been a customer since 2024 and have always been very satisfied with ATOL's products and services in Bergerac city center. A huge thank you to Emilie, who lent me a frame while I waited to permanently replace the one I had broken; her professionalism, patience, and kindness are truly remarkable.",
      "date": "2026-12-19"
-    },
-    {
-     "auteur": "tiffany Gao",
-     "note": 5,
-     "texte": "Très Bonne expérience ! Conseillers agréables et professionnels et lunettes prêtes extrêmement vite ! Un beau choix de montures, je recommande ❤️\n\n(Translated by Google)\nExcellent experience! Friendly and professional staff, and glasses ready extremely quickly! A great selection of frames, I highly recommend it ❤️",
-     "date": "2026-12-17"
-    },
-    {
-     "auteur": "Olivier Huez",
-     "note": 5,
-     "texte": "(Translated by Google) Excellent welcome, very professional advice in a friendly atmosphere\n\n(Original)\nTrés bon accueil,  conseils trés pro dans une ambiance sympathique",
-     "date": "2026-12-15"
     }
    ],
    "totaux": {
-    "avis": 215,
+    "avis": 217,
     "examens": null,
     "impressions": 124,
     "impressions_depuis": "2026-01-01"
@@ -128,7 +128,7 @@
     }
    ],
    "totaux": {
-    "avis": 250,
+    "avis": 251,
     "examens": 65,
     "impressions": 313,
     "impressions_depuis": "2026-01-01"
@@ -349,7 +349,7 @@
    ],
    "totaux": {
     "avis": 46,
-    "examens": 16,
+    "examens": 18,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 303,
+    "avis": 304,
     "examens": 85,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 224,
+    "avis": 225,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 265,
+    "avis": 266,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -814,7 +814,7 @@
    "totaux": {
     "avis": 87,
     "examens": 35,
-    "impressions": 61,
+    "impressions": 64,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -824,6 +824,12 @@
    "enseigne": "ATOL",
    "ville": "NONTRON",
    "derniers_avis": [
+    {
+     "auteur": "Alejandra Gomez",
+     "note": 5,
+     "texte": "Excellent customer service. The staff is attentive and kind, always willing to provide not only good service but also helpful advice.",
+     "date": "2026-12-22"
+    },
     {
      "auteur": "Catherine LARVOR",
      "note": 5,
@@ -847,16 +853,10 @@
      "note": 5,
      "texte": "Sympathique, avenant et aide\n\n(Translated by Google)\nFriendly, approachable and helpful",
      "date": "2026-08-31"
-    },
-    {
-     "auteur": "thierry deysse",
-     "note": 5,
-     "texte": "Tres tres bien et personnel sympathique merci\n\n(Translated by Google)\nVery, very good and friendly staff, thank you",
-     "date": "2026-08-26"
     }
    ],
    "totaux": {
-    "avis": 43,
+    "avis": 44,
     "examens": 11,
     "impressions": 53,
     "impressions_depuis": "2026-01-01"
@@ -874,11 +874,6 @@
      "texte": "Je recommande grandement Optic2000 Périgueux avec lesquels j’ai pu prendre 2 paires de lunettes de correction via Cédric et Tiphany qui m’ont extrêmement bien conseillé du début à la fin. Même si tout le reste du personnel était extrêmement …"
     },
     {
-     "auteur": "Cyrille Geiger",
-     "note": 5,
-     "texte": "Très belle expérience avec Cédric. Sélection de montures adaptées à mon visage et commande de modèles pour essayer sans engagement. Explication de toutes les technologies des verres pour choisir les plus adaptés à mes habitudes et usages en …"
-    },
-    {
      "auteur": "Lola Gomes",
      "note": 5,
      "texte": "Personnel très accueillant et bienveillant. Venue pour des réparations, le résultat est très satisfaisant et gratuit !"
@@ -892,6 +887,11 @@
      "auteur": "Margaux Barus",
      "note": 5,
      "texte": "Très satisfaite de mon passage chez Optic 2000. Un grand merci à toute l’équipe et plus particulièrement à Cédric et Tifany pour leur accueil chaleureux, leur bienveillance et leurs précieux conseils ! À bientôt 😎🤓 …"
+    },
+    {
+     "auteur": "Nicolas Cherifi",
+     "note": 5,
+     "texte": "Nous avons été parfaitement accueilli par une équipe jeune et sympathique pour un simple entretien de lunettes je reviendrai pour devenir client régulier comme quoi de vrais commerçants existent encore"
     }
    ],
    "totaux": {
@@ -1073,7 +1073,7 @@
    "totaux": {
     "avis": 67,
     "examens": 15,
-    "impressions": 82,
+    "impressions": 83,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1425,7 +1425,7 @@
    "totaux": {
     "avis": 62,
     "examens": 8,
-    "impressions": 57,
+    "impressions": 58,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1468,7 +1468,7 @@
    ],
    "totaux": {
     "avis": 137,
-    "examens": 16,
+    "examens": 17,
     "impressions": 118,
     "impressions_depuis": "2026-01-01"
    }
@@ -1512,7 +1512,7 @@
    ],
    "totaux": {
     "avis": 69,
-    "examens": 35,
+    "examens": 36,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1600,7 +1600,7 @@
    ],
    "totaux": {
     "avis": 33,
-    "examens": 56,
+    "examens": 57,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2883,9 +2883,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 3,
-    "soumis": 3,
-    "valides": 3,
+    "demandes": 5,
+    "soumis": 5,
+    "valides": 4,
     "sources": "avis + lyleoo"
    }
   ],
@@ -3783,8 +3783,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 1,
-    "soumis": 1,
+    "demandes": 2,
+    "soumis": 2,
     "valides": 1,
     "sources": "avis + lyleoo"
    }
@@ -5126,16 +5126,16 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 250,
+    "avis_cumules": 251,
     "faces": 0,
     "branches": 2,
     "goodies": 0,
     "impressions": 2,
     "demandes": 5,
     "soumis": 5,
-    "valides": 5,
+    "valides": 6,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -7379,10 +7379,10 @@
     "avis_nouveaux": 1,
     "note": 4.6,
     "avis_cumules": 67,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -7833,8 +7833,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 3,
-    "soumis": 3,
+    "demandes": 4,
+    "soumis": 4,
     "valides": 3,
     "sources": "avis + lyleoo"
    }
@@ -9183,9 +9183,9 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
-    "soumis": 1,
-    "valides": 1,
+    "demandes": 2,
+    "soumis": 2,
+    "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -10529,10 +10529,10 @@
     "avis_nouveaux": 0,
     "note": 4.7,
     "avis_cumules": 62,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -14135,7 +14135,7 @@
     "impressions": 0,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -15476,9 +15476,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 43,
+    "avis_cumules": 44,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15929,10 +15929,10 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 87,
-    "faces": 0,
-    "branches": 0,
+    "faces": 2,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 3,
     "demandes": 3,
     "soumis": 3,
     "valides": 3,
@@ -16376,9 +16376,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 303,
+    "avis_cumules": 304,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -16826,9 +16826,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 265,
+    "avis_cumules": 266,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -17550,9 +17550,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 215,
+    "avis_cumules": 217,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -17824,9 +17824,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 224,
+    "avis_cumules": 225,
     "faces": null,
     "branches": null,
     "goodies": null,
