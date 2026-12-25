@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:00:04",
+ "generated_at": "2026-12-25T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -97,6 +97,12 @@
    "ville": "BOULAZAC",
    "derniers_avis": [
     {
+     "auteur": "Clément Murati",
+     "note": 5,
+     "texte": "Les opticiens sont très à l’écoute, attentifs à nos besoins et de très bons conseils. Merci à toute l’équipe.\n\n(Translated by Google)\nThe opticians are very attentive, responsive to our needs, and offer excellent advice. Thank you to the whole team.",
+     "date": "2026-12-24"
+    },
+    {
      "auteur": "Estève Corbiere",
      "note": 5,
      "texte": "Parfait\n\n(Translated by Google)\nPerfect",
@@ -119,16 +125,10 @@
      "note": 5,
      "texte": "(Translated by Google) Excellent welcome, good advice and speed.\n\n(Original)\nTrès bon accueil, bons conseils et rapidité.",
      "date": "2026-12-12"
-    },
-    {
-     "auteur": "Alexandre Jasick",
-     "note": 5,
-     "texte": "(Translated by Google) Very professional, attentive staff and good advice.\n\n(Original)\nTrès professionnel, personnel à l’écoute et de bons conseils.",
-     "date": "2026-12-10"
     }
    ],
    "totaux": {
-    "avis": 251,
+    "avis": 252,
     "examens": 66,
     "impressions": 313,
     "impressions_depuis": "2026-01-01"
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 304,
+    "avis": 305,
     "examens": 86,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 227,
+    "avis": 228,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -615,6 +615,11 @@
      "texte": "Accueil très professionnel et chaleureux . Écoute active , disponibilité , patience , sourires etc … en fait , un vrai plaisir à tout point de vue . De plus,  du choix dans les marques et les modèles , des conseils éclairés sur les formes …"
     },
     {
+     "auteur": "Chloe Combes",
+     "note": 5,
+     "texte": "C’est déjà ma troisième paire de lunettes achetée chez Optic 2000 et je suis toujours aussi satisfaite ! L’accueil est toujours très chaleureux, les conseillers sont à l’écoute et de très bons conseils. Il y a également un large choix de lunettes, de quoi trouver son bonheur ! Je recommande sans hésiter 😊 …"
+    },
+    {
      "auteur": "David Lempereur",
      "note": 5,
      "texte": "Je suis entré dans l'échoppe de Marsac sans trop d'espoir\nLes dames qui m'ont accueilli m'ont mis à l'aise et ont réalisé une réparation impossible 😇 …"
@@ -628,11 +633,6 @@
      "auteur": "Henri H F PHOTOS",
      "note": 5,
      "texte": "Accueil excellent. Prise en charge rapide de la demande. Détails précis sur les qualités des verres à utiliser pour répondre de manière précise à ma demande. Rapidité de la réalisation des lunettes. Information de l’arrivée des lunettes par …"
-    },
-    {
-     "auteur": "Pistouille Pistouille",
-     "note": 5,
-     "texte": "Très bon accueil dans cette boutique, les conseillères à qui j'ai eu affaire pour la commande ou la réception de ma paire de lunette ont été de bons conseils.\nService parfait, test des lunettes, bonnes explications. Je recommande 😊 …"
     }
    ],
    "totaux": {
@@ -813,7 +813,7 @@
    ],
    "totaux": {
     "avis": 88,
-    "examens": 36,
+    "examens": 37,
     "impressions": 64,
     "impressions_depuis": "2026-01-01"
    }
@@ -941,7 +941,7 @@
    "totaux": {
     "avis": 67,
     "examens": 62,
-    "impressions": 119,
+    "impressions": 121,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1073,7 +1073,7 @@
    "totaux": {
     "avis": 67,
     "examens": 15,
-    "impressions": 83,
+    "impressions": 86,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -1116,7 +1116,7 @@
    ],
    "totaux": {
     "avis": 15,
-    "examens": 18,
+    "examens": 17,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1204,7 +1204,7 @@
    ],
    "totaux": {
     "avis": 45,
-    "examens": 48,
+    "examens": 49,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -1423,7 +1423,7 @@
     }
    ],
    "totaux": {
-    "avis": 62,
+    "avis": 63,
     "examens": 8,
     "impressions": 58,
     "impressions_depuis": "2026-01-01"
@@ -1512,7 +1512,7 @@
    ],
    "totaux": {
     "avis": 69,
-    "examens": 36,
+    "examens": 37,
     "impressions": null,
     "impressions_depuis": null
    }
@@ -2429,13 +2429,13 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 67,
-    "faces": 0,
-    "branches": 0,
+    "faces": 1,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 5,
     "soumis": 7,
-    "valides": 5,
+    "valides": 6,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -5126,9 +5126,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 251,
+    "avis_cumules": 252,
     "faces": 0,
     "branches": 2,
     "goodies": 0,
@@ -5583,7 +5583,7 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 0,
+    "demandes": -1,
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo"
@@ -7379,10 +7379,10 @@
     "avis_nouveaux": 1,
     "note": 4.6,
     "avis_cumules": 67,
-    "faces": 1,
-    "branches": 0,
+    "faces": 2,
+    "branches": 2,
     "goodies": 0,
-    "impressions": 1,
+    "impressions": 4,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -7833,8 +7833,8 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 4,
-    "soumis": 4,
+    "demandes": 5,
+    "soumis": 5,
     "valides": 3,
     "sources": "avis + lyleoo"
    }
@@ -10526,9 +10526,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.7,
-    "avis_cumules": 62,
+    "avis_cumules": 63,
     "faces": 1,
     "branches": 0,
     "goodies": 0,
@@ -11883,9 +11883,9 @@
     "branches": null,
     "goodies": null,
     "impressions": null,
-    "demandes": 1,
-    "soumis": 1,
-    "valides": 0,
+    "demandes": 2,
+    "soumis": 2,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -15933,8 +15933,8 @@
     "branches": 1,
     "goodies": 0,
     "impressions": 3,
-    "demandes": 4,
-    "soumis": 4,
+    "demandes": 5,
+    "soumis": 5,
     "valides": 3,
     "sources": "avis + lyleoo + oomade"
    }
@@ -16376,16 +16376,16 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 5,
-    "avis_cumules": 304,
+    "avis_cumules": 305,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
     "demandes": 3,
     "soumis": 3,
-    "valides": 2,
+    "valides": 3,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -17824,9 +17824,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 3,
+    "avis_nouveaux": 4,
     "note": 4.9,
-    "avis_cumules": 227,
+    "avis_cumules": 228,
     "faces": null,
     "branches": null,
     "goodies": null,
