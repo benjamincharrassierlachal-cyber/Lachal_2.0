@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:00:03",
+ "generated_at": "2026-12-26T08:00:04",
  "trophy_start_date": null,
  "stores": [
   {
@@ -348,7 +348,7 @@
     }
    ],
    "totaux": {
-    "avis": 47,
+    "avis": 48,
     "examens": 18,
     "impressions": null,
     "impressions_depuis": null
@@ -454,14 +454,14 @@
      "texte": "Super sympas.\nOn est venue avec des lunettes neuve qui ont pris très chère par un retour de branche. La jeune dame nous les à réparé gratuitement c'est un miracle."
     },
     {
+     "auteur": "Maelou Legac",
+     "note": 5,
+     "texte": "Accueil parfait,on m a donne de tres bon conseil,lunettes de qualité ,le magazin est propre et spacieux ."
+    },
+    {
      "auteur": "OLIVE KGM",
      "note": 5,
      "texte": "Excellent accueil du responsable du magasin qui a gentiment trouvé une solution pour réparer gracieusement mes lunettes cassées sur la route des vacances me permettant de continuer mon périple. Un grand merci pour ce professionnalisme qui mérite d'être souligné."
-    },
-    {
-     "auteur": "Philippe Nevendel",
-     "note": 5,
-     "texte": "Très bon accueil a l'écoute des clients très bon service et rapide un grand merci"
     }
    ],
    "totaux": {
@@ -2435,7 +2435,7 @@
     "impressions": 2,
     "demandes": 5,
     "soumis": 7,
-    "valides": 6,
+    "valides": 7,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -2876,9 +2876,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.8,
-    "avis_cumules": 47,
+    "avis_cumules": 48,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -5135,7 +5135,7 @@
     "impressions": 2,
     "demandes": 6,
     "soumis": 6,
-    "valides": 6,
+    "valides": 7,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -15935,7 +15935,7 @@
     "impressions": 3,
     "demandes": 5,
     "soumis": 5,
-    "valides": 3,
+    "valides": 5,
     "sources": "avis + lyleoo + oomade"
    }
   ],
