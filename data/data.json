@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:00:04",
+ "generated_at": "2026-12-27T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -173,7 +173,7 @@
    ],
    "totaux": {
     "avis": 46,
-    "examens": 32,
+    "examens": 33,
     "impressions": 131,
     "impressions_depuis": "2026-01-01"
    }
@@ -361,11 +361,6 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
-     "auteur": "Ken Banks",
-     "note": 5,
-     "texte": "Cette boutique est magnifique. Le personnel est attentif, professionnel, bienveillant et toujours ravi d'aider. Tout le monde a à cœur d'offrir une excellente expérience client. Mon épouse et moi nous y sommes rendus à plusieurs reprises …"
-    },
-    {
      "auteur": "Emma Fait",
      "note": 5,
      "texte": "Très bon accueil, une équipe agréable et à l’écoute. J’ai reçu de très bons conseils et j’ai particulièrement apprécié leur réactivité. Une très bonne expérience, je recommande sans hésiter !"
@@ -384,10 +379,15 @@
      "auteur": "Sonia Abdelmalek",
      "note": 5,
      "texte": "Un grand merci à Marion pour son accueil et son professionnalisme ! Elle est très agréable, à l’écoute et surtout très patiente. Ses explications sont claires et précises, et elle sait encourager et rassurer avec beaucoup de bienveillance. C’est vraiment appréciable de se sentir aussi bien accompagnée. Merci Marion !"
+    },
+    {
+     "auteur": "Ken Banks",
+     "note": 5,
+     "texte": "Cette boutique est magnifique. Le personnel est attentif, professionnel, bienveillant et toujours ravi d'aider. Tout le monde a à cœur d'offrir une excellente expérience client. Mon épouse et moi nous y sommes rendus à plusieurs reprises …"
     }
    ],
    "totaux": {
-    "avis": 305,
+    "avis": 307,
     "examens": 86,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 228,
+    "avis": 229,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -620,6 +620,11 @@
      "texte": "C’est déjà ma troisième paire de lunettes achetée chez Optic 2000 et je suis toujours aussi satisfaite ! L’accueil est toujours très chaleureux, les conseillers sont à l’écoute et de très bons conseils. Il y a également un large choix de lunettes, de quoi trouver son bonheur ! Je recommande sans hésiter 😊 …"
     },
     {
+     "auteur": "celine lemaitre",
+     "note": 5,
+     "texte": "Parfait, les conseillers sont très a l'écoute du client et d'une grande amabilité. Je conseille ce magasin avec un grand choix de lunettes , il y en a pour tous les goûts"
+    },
+    {
      "auteur": "David Lempereur",
      "note": 5,
      "texte": "Je suis entré dans l'échoppe de Marsac sans trop d'espoir\nLes dames qui m'ont accueilli m'ont mis à l'aise et ont réalisé une réparation impossible 😇 …"
@@ -628,11 +633,6 @@
      "auteur": "Sylviane Branger",
      "note": 5,
      "texte": "Une très belle expérience chez Optique 2000, comme tous les deux ans ! 😊 Toujours un plaisir de venir, avec un accueil au top et de bons conseils. Je repars ravie ! …"
-    },
-    {
-     "auteur": "Henri H F PHOTOS",
-     "note": 5,
-     "texte": "Accueil excellent. Prise en charge rapide de la demande. Détails précis sur les qualités des verres à utiliser pour répondre de manière précise à ma demande. Rapidité de la réalisation des lunettes. Information de l’arrivée des lunettes par …"
     }
    ],
    "totaux": {
@@ -856,7 +856,7 @@
     }
    ],
    "totaux": {
-    "avis": 44,
+    "avis": 45,
     "examens": 11,
     "impressions": 53,
     "impressions_depuis": "2026-01-01"
@@ -874,11 +874,6 @@
      "texte": "Je recommande grandement Optic2000 Périgueux avec lesquels j’ai pu prendre 2 paires de lunettes de correction via Cédric et Tiphany qui m’ont extrêmement bien conseillé du début à la fin. Même si tout le reste du personnel était extrêmement …"
     },
     {
-     "auteur": "Lola Gomes",
-     "note": 5,
-     "texte": "Personnel très accueillant et bienveillant. Venue pour des réparations, le résultat est très satisfaisant et gratuit !"
-    },
-    {
      "auteur": "Anna Michaud",
      "note": 5,
      "texte": "Accueil chaleureux et employés à l'écoute des demandes. Les conseils donnés m'ont bien renseigné sur les démarches. Ainsi, je suis contente d'avoir pris mes lunettes dans cette boutique."
@@ -892,6 +887,11 @@
      "auteur": "Nicolas Cherifi",
      "note": 5,
      "texte": "Nous avons été parfaitement accueilli par une équipe jeune et sympathique pour un simple entretien de lunettes je reviendrai pour devenir client régulier comme quoi de vrais commerçants existent encore"
+    },
+    {
+     "auteur": "Cyrille Geiger",
+     "note": 5,
+     "texte": "Très belle expérience avec Cédric. Sélection de montures adaptées à mon visage et commande de modèles pour essayer sans engagement. Explication de toutes les technologies des verres pour choisir les plus adaptés à mes habitudes et usages en …"
     }
    ],
    "totaux": {
@@ -939,7 +939,7 @@
     }
    ],
    "totaux": {
-    "avis": 67,
+    "avis": 68,
     "examens": 62,
     "impressions": 121,
     "impressions_depuis": "2026-01-01"
@@ -1392,6 +1392,12 @@
    "ville": "SAINT-ASTIER",
    "derniers_avis": [
     {
+     "auteur": "Fran24 “Fran24”",
+     "note": 5,
+     "texte": "Personne trés agréable Trouve toujours des solutions j adore merci\n\n(Translated by Google)\nA very pleasant person. Always finds solutions. I love it, thank you.",
+     "date": "2026-12-26"
+    },
+    {
      "auteur": "Marie Huguette",
      "note": 4,
      "texte": "Personnel très agréable et très compétent\n\n(Translated by Google)\nVery pleasant and highly competent staff",
@@ -1414,16 +1420,10 @@
      "note": 5,
      "texte": "(Translated by Google) Excellent service. Quick and efficient work. Thank you.\n\n(Original)\nTrès bon accueil. Travail rapide et efficace. Merci.",
      "date": "2026-11-26"
-    },
-    {
-     "auteur": "École Champi",
-     "note": 5,
-     "texte": "(Translated by Google) A customer of the Opticians of Lachal StAstier team for ten years, especially Armelle,\n\n-initially for the excellent value for money after comparing several options,\n\n-then for the warm welcome, help with choices, advice on progressive lenses...\nIn addition to being a local business, I was once again completely satisfied... I will return and\n\nI highly recommend them.\n\n(Original)\nClient depuis dix ans de l'équipe Opticiens de Lachal StAstier, en particulier Armelle,\n-au début pour Rapport Qualité/Prix après plusieurs Comparaisons,\n-puis pour Qualité Accueil, Aide aux choix, Conseils sur \"progressifs\"...\nEn plus de Commerçant local j'ai encore une fois trouvé pleine Satisfaction... je reviendrai et\nJe recommande",
-     "date": "2026-11-19"
     }
    ],
    "totaux": {
-    "avis": 63,
+    "avis": 64,
     "examens": 8,
     "impressions": 58,
     "impressions_depuis": "2026-01-01"
@@ -2426,9 +2426,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.8,
-    "avis_cumules": 67,
+    "avis_cumules": 68,
     "faces": 1,
     "branches": 1,
     "goodies": 0,
@@ -4233,8 +4233,8 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
-    "soumis": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
    }
@@ -10526,9 +10526,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.7,
-    "avis_cumules": 63,
+    "avis_cumules": 64,
     "faces": 1,
     "branches": 0,
     "goodies": 0,
@@ -15476,9 +15476,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.8,
-    "avis_cumules": 44,
+    "avis_cumules": 45,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -16376,9 +16376,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 4,
     "note": 5,
-    "avis_cumules": 305,
+    "avis_cumules": 307,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -17824,9 +17824,9 @@
     "semaine": "2026-S52",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "avis_nouveaux": 4,
+    "avis_nouveaux": 5,
     "note": 4.9,
-    "avis_cumules": 228,
+    "avis_cumules": 229,
     "faces": null,
     "branches": null,
     "goodies": null,
