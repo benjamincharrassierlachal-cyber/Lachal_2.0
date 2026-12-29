@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:00:03",
+ "generated_at": "2026-12-29T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -371,11 +371,6 @@
      "texte": "Un grand merci à toute l’équipe pour son accueil et sa gentillesse ! Après avoir perdu une branche de mes lunettes, ils font le nécessaire pour m’en trouver une de remplacement pour que je puisse repartir avec mes lunettes. Un vrai sens du …"
     },
     {
-     "auteur": "jean-jacques lebacq",
-     "note": 5,
-     "texte": "Excellent accueil. Bons conseils sur le choix des montures, j'ai trouvé en quelques essais rapidement la monture qui me convenait avec l'aide précieuse de la conseillère. Livraison rapide, en seulement quelques jours. Merci à l'équipe"
-    },
-    {
      "auteur": "Sonia Abdelmalek",
      "note": 5,
      "texte": "Un grand merci à Marion pour son accueil et son professionnalisme ! Elle est très agréable, à l’écoute et surtout très patiente. Ses explications sont claires et précises, et elle sait encourager et rassurer avec beaucoup de bienveillance. C’est vraiment appréciable de se sentir aussi bien accompagnée. Merci Marion !"
@@ -384,11 +379,16 @@
      "auteur": "Ken Banks",
      "note": 5,
      "texte": "Cette boutique est magnifique. Le personnel est attentif, professionnel, bienveillant et toujours ravi d'aider. Tout le monde a à cœur d'offrir une excellente expérience client. Mon épouse et moi nous y sommes rendus à plusieurs reprises …"
+    },
+    {
+     "auteur": "jean-jacques lebacq",
+     "note": 5,
+     "texte": "Excellent accueil. Bons conseils sur le choix des montures, j'ai trouvé en quelques essais rapidement la monture qui me convenait avec l'aide précieuse de la conseillère. Livraison rapide, en seulement quelques jours. Merci à l'équipe"
     }
    ],
    "totaux": {
     "avis": 307,
-    "examens": 86,
+    "examens": 87,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
    }
@@ -615,6 +615,11 @@
      "texte": "Accueil très professionnel et chaleureux . Écoute active , disponibilité , patience , sourires etc … en fait , un vrai plaisir à tout point de vue . De plus,  du choix dans les marques et les modèles , des conseils éclairés sur les formes …"
     },
     {
+     "auteur": "Angelique Elcrin",
+     "note": 5,
+     "texte": "Très bon accueil. Nous sommes reçus avec bienveillance, l'équipe est sympathique et très professionnelle. La patience lorsque nous choisissons nos lunettes est bien appréciable, nous ne nous sentons pas oppressés. Tout est parfait ! Nous recommandons vivement Optic 2000 à Marsac sur l'Isle !"
+    },
+    {
      "auteur": "Chloe Combes",
      "note": 5,
      "texte": "C’est déjà ma troisième paire de lunettes achetée chez Optic 2000 et je suis toujours aussi satisfaite ! L’accueil est toujours très chaleureux, les conseillers sont à l’écoute et de très bons conseils. Il y a également un large choix de lunettes, de quoi trouver son bonheur ! Je recommande sans hésiter 😊 …"
@@ -628,11 +633,6 @@
      "auteur": "David Lempereur",
      "note": 5,
      "texte": "Je suis entré dans l'échoppe de Marsac sans trop d'espoir\nLes dames qui m'ont accueilli m'ont mis à l'aise et ont réalisé une réparation impossible 😇 …"
-    },
-    {
-     "auteur": "Henri H F PHOTOS",
-     "note": 5,
-     "texte": "Accueil excellent. Prise en charge rapide de la demande. Détails précis sur les qualités des verres à utiliser pour répondre de manière précise à ma demande. Rapidité de la réalisation des lunettes. Information de l’arrivée des lunettes par …"
     }
    ],
    "totaux": {
@@ -869,6 +869,11 @@
    "ville": "PERIGUEUX",
    "derniers_avis": [
     {
+     "auteur": "TA NNY",
+     "note": 5,
+     "texte": "Un bon service client avec de bons conseils sur le choix des lunettes et des verres. J'ai reçu mes lunettes le lendemain de ma commande. Je recommande"
+    },
+    {
      "auteur": "Kevin Nsa",
      "note": 5,
      "texte": "Je recommande grandement Optic2000 Périgueux avec lesquels j’ai pu prendre 2 paires de lunettes de correction via Cédric et Tiphany qui m’ont extrêmement bien conseillé du début à la fin. Même si tout le reste du personnel était extrêmement …"
@@ -887,11 +892,6 @@
      "auteur": "Margaux Barus",
      "note": 5,
      "texte": "Très satisfaite de mon passage chez Optic 2000. Un grand merci à toute l’équipe et plus particulièrement à Cédric et Tifany pour leur accueil chaleureux, leur bienveillance et leurs précieux conseils ! À bientôt 😎🤓 …"
-    },
-    {
-     "auteur": "Nicolas Cherifi",
-     "note": 5,
-     "texte": "Nous avons été parfaitement accueilli par une équipe jeune et sympathique pour un simple entretien de lunettes je reviendrai pour devenir client régulier comme quoi de vrais commerçants existent encore"
     }
    ],
    "totaux": {
@@ -1304,6 +1304,18 @@
    "ville": "SAINT-SEURIN-SUR-L'ISLE",
    "derniers_avis": [
     {
+     "auteur": "Brigitte Brun",
+     "note": 5,
+     "texte": "Mon opticien m a réparé mes lunettes en 3d  service rapide et efficace supeerby\n\n(Translated by Google)\nMy optician repaired my glasses using 3D printing; fast and efficient service, superb!",
+     "date": "2026-12-28"
+    },
+    {
+     "auteur": "eva phédol",
+     "note": 5,
+     "texte": "De passage aujourd'hui pour changer mes verres. Très bien accueillie et conseillée, comme toujours !\nJ'ai pu découvrir les nouvelles lunettes Meta ! je vous invite à faire un petit détour 😄\n\n(Translated by Google)\nStopped in today to get my lenses changed. I received a very warm welcome and excellent advice, as always!\n\nI got to check out the new Meta glasses! I encourage you to take a look 😄",
+     "date": "2026-12-28"
+    },
+    {
      "auteur": "patrice arson",
      "note": 5,
      "texte": "(Translated by Google) Competent and available\n\n(Original)\nCompetents et  disponibles",
@@ -1320,24 +1332,12 @@
      "note": 5,
      "texte": "Très accueillant\n\n(Translated by Google)\nVery welcoming",
      "date": "2026-09-22"
-    },
-    {
-     "auteur": "Rodolphe Gallinad",
-     "note": 5,
-     "texte": "Je recommande la boutique de St seurin sur l'isle.\n\n(Translated by Google)\nI recommend the shop in St Seurin sur l'Isle.",
-     "date": "2026-09-08"
-    },
-    {
-     "auteur": "Patrick Mierlot",
-     "note": 5,
-     "texte": "(Translated by Google) perfect welcome and advice\n\n(Original)\naccueil et conseil parfait",
-     "date": "2026-08-29"
     }
    ],
    "totaux": {
-    "avis": 53,
+    "avis": 55,
     "examens": 9,
-    "impressions": 91,
+    "impressions": 92,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -2445,14 +2445,14 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 68,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "11": [
@@ -4309,14 +4309,14 @@
     "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 46,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 1,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "15": [
@@ -5241,14 +5241,14 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 252,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "18": [
@@ -6170,17 +6170,17 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 53,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "avis_cumules": 55,
+    "faces": 1,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "2": [
@@ -6639,14 +6639,14 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 47,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "20": [
@@ -7105,14 +7105,14 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 25,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "21": [
@@ -7571,14 +7571,14 @@
     "avis_nouveaux": 0,
     "note": 4.6,
     "avis_cumules": 67,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "22": [
@@ -9435,14 +9435,14 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 137,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "28": [
@@ -10833,14 +10833,14 @@
     "avis_nouveaux": 0,
     "note": 4.7,
     "avis_cumules": 64,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "30": [
@@ -11299,14 +11299,14 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 54,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "31": [
@@ -14561,14 +14561,14 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 175,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "38": [
@@ -15959,14 +15959,14 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 45,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "6": [
@@ -16425,14 +16425,14 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 88,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "703": [
@@ -16891,14 +16891,14 @@
     "avis_nouveaux": 0,
     "note": 5,
     "avis_cumules": 307,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
-    "demandes": 0,
-    "soumis": 0,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
+    "demandes": 1,
+    "soumis": 1,
     "valides": 0,
-    "sources": "avis + lyleoo"
+    "sources": "avis + lyleoo + oomade"
    }
   ],
   "780": [
@@ -18113,14 +18113,14 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 218,
-    "faces": null,
-    "branches": null,
-    "goodies": null,
-    "impressions": null,
+    "faces": 0,
+    "branches": 0,
+    "goodies": 0,
+    "impressions": 0,
     "demandes": null,
     "soumis": null,
     "valides": null,
-    "sources": "avis"
+    "sources": "avis + oomade"
    }
   ],
   "570": [
