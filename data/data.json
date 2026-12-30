@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:00:03",
+ "generated_at": "2026-12-30T08:00:02",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,18 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "Celia Turcki",
+     "note": 5,
+     "texte": "nickel",
+     "date": "2026-12-29"
+    },
+    {
+     "auteur": "Lopez emilie",
+     "note": 4,
+     "texte": "Accueil agréable, rapide et efficace, merci.\n\n(Translated by Google)\nPleasant, quick and efficient service, thank you.",
+     "date": "2026-12-29"
+    },
+    {
      "auteur": "Le Nué Sabine",
      "note": 5,
      "texte": "Ma petite fille, en vacances chez moi, avait besoin d'un réglage de ses lunettes. J'ai été accueillie avec sympathie et surtout une extrême bienveillance vis à vis de ma petite fille. Je recommande les yeux fermés à 200 %\n\n(Translated by Google)\nMy granddaughter, who was visiting me on vacation, needed her glasses adjusted. I was greeted with warmth and, above all, with exceptional kindness towards my little girl. I recommend them without hesitation, 200%!",
@@ -69,22 +81,10 @@
      "note": 5,
      "texte": "Réparation ultra rapide de mes lunettes.\n\n(Translated by Google)\nMy glasses were repaired extremely quickly.",
      "date": "2026-12-22"
-    },
-    {
-     "auteur": "florence métin",
-     "note": 5,
-     "texte": "Très aimable et serviable.\nMerci\n\n(Translated by Google)\nVery kind and helpful.\nThank you.",
-     "date": "2026-12-19"
-    },
-    {
-     "auteur": "CALUM NEILL",
-     "note": 5,
-     "texte": "Client depuis plusieurs années, je peux témoigner d’une accueil chaleureux et une personnelle à l’écoute.\n\n(Translated by Google)\nAs a customer for several years, I can attest to a warm welcome and attentive staff.",
-     "date": "2026-12-19"
     }
    ],
    "totaux": {
-    "avis": 218,
+    "avis": 220,
     "examens": null,
     "impressions": 124,
     "impressions_depuis": "2026-01-01"
@@ -130,7 +130,7 @@
    "totaux": {
     "avis": 252,
     "examens": 66,
-    "impressions": 313,
+    "impressions": 314,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -387,7 +387,7 @@
     }
    ],
    "totaux": {
-    "avis": 307,
+    "avis": 314,
     "examens": 87,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 229,
+    "avis": 230,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -940,7 +940,7 @@
    ],
    "totaux": {
     "avis": 68,
-    "examens": 62,
+    "examens": 61,
     "impressions": 121,
     "impressions_depuis": "2026-01-01"
    }
@@ -1128,6 +1128,12 @@
    "ville": "SOUILLAC",
    "derniers_avis": [
     {
+     "auteur": "stéphanie gaillet",
+     "note": 5,
+     "texte": "(Translated by Google) Very welcoming,\nAdjustments offered and quality service.\n\n(Original)\nTrès bon accueil,\nAjustages offerts et service de qualité.",
+     "date": "2026-12-29"
+    },
+    {
      "auteur": "Mireille Munch",
      "note": 5,
      "texte": "(Translated by Google) Very professional, good advice, very kind, and the icing on the cake: super fast delivery 😃\n\n(Original)\nTrès pro, de bon conseil, d’une grande gentillesse et cerise sur le gâteau livraison hyper rapide 😃",
@@ -1150,16 +1156,10 @@
      "note": 5,
      "texte": "(Translated by Google) Thank you again for your patience, your kindness and your good advice for my elderly mother.\n\n(Original)\nMerci encore pour votre patiente, votre gentillesse et vos bons conseils pour ma maman âgée.",
      "date": "2026-12-17"
-    },
-    {
-     "auteur": "Lurdes",
-     "note": 4,
-     "texte": "(Translated by Google) Excellent service.\nStaff were attentive to my requests.\n\n(Original)\nTrès bon accueil\nPersonnel à l écoute de  mes demandes",
-     "date": "2026-12-16"
     }
    ],
    "totaux": {
-    "avis": 54,
+    "avis": 56,
     "examens": 65,
     "impressions": 77,
     "impressions_depuis": "2026-01-01"
@@ -1436,6 +1436,12 @@
    "ville": "THIVIERS",
    "derniers_avis": [
     {
+     "auteur": "Florence Planchon",
+     "note": 5,
+     "texte": "Très bien reçu.\nTrès bien renseigné et un service a l'ecoute\n\n(Translated by Google)\nI received a very warm welcome.\nI was very well informed and the service was attentive.",
+     "date": "2026-12-29"
+    },
+    {
      "auteur": "Didier Mouney",
      "note": 5,
      "texte": "(Translated by Google) Thanks to Elia for helping me out quickly and with a very warm welcome.\n\n(Original)\nMerci à Elia de m’avoir depanner rapidement avec un très bon acceuil.",
@@ -1458,18 +1464,12 @@
      "note": 4,
      "texte": "(Translated by Google) I went to Atol to get new glasses and unfortunately broke mine due to mishandling. But just like that, I left with a temporary pair thanks to the 3D printer. Efficiency, speed, and quality. Thank you to the whole team.\n\n(Original)\nJe suis venue chez Atol pour changer mes lunettes et par malchance j'ai cassé les miennes par mauvaise manipulation. Et hop , je suis repartie avec une paire provisoire grâce à l'imprimante 3D . Efficacité, rapidité et qualité. Merci à toute l'équipe.",
      "date": "2026-11-12"
-    },
-    {
-     "auteur": "Jean-charles Bonneau",
-     "note": 5,
-     "texte": "(Translated by Google) The store manager and his apprentices are very professional… Thank you.\nJ-Charles\n\n(Original)\nResponsable de magasin très professionnel ainsi que ses apprenties…\nMerci\nJ-Charles",
-     "date": "2026-11-12"
     }
    ],
    "totaux": {
-    "avis": 137,
+    "avis": 138,
     "examens": 17,
-    "impressions": 118,
+    "impressions": 120,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -2449,7 +2449,7 @@
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 0,
+    "demandes": -1,
     "soumis": 0,
     "valides": 0,
     "sources": "avis + lyleoo + oomade"
@@ -5241,10 +5241,10 @@
     "avis_nouveaux": 0,
     "note": 4.9,
     "avis_cumules": 252,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -9432,13 +9432,13 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 137,
-    "faces": 0,
-    "branches": 0,
+    "avis_cumules": 138,
+    "faces": 1,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -11296,9 +11296,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 54,
+    "avis_cumules": 56,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -16888,9 +16888,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 7,
     "note": 5,
-    "avis_cumules": 307,
+    "avis_cumules": 314,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -18110,9 +18110,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 218,
+    "avis_cumules": 220,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -18400,9 +18400,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 229,
+    "avis_cumules": 230,
     "faces": null,
     "branches": null,
     "goodies": null,
