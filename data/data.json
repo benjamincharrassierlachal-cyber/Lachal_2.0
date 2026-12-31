@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:00:02",
+ "generated_at": "2026-12-31T08:00:03",
  "trophy_start_date": null,
  "stores": [
   {
@@ -86,7 +86,7 @@
    "totaux": {
     "avis": 220,
     "examens": null,
-    "impressions": 124,
+    "impressions": 126,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -96,6 +96,12 @@
    "enseigne": "ATOL",
    "ville": "BOULAZAC",
    "derniers_avis": [
+    {
+     "auteur": "Chrystelle",
+     "note": 5,
+     "texte": "Excellent accueil, la boutique est très agréable.\nEt de très bons conseils 👍\n\n(Translated by Google)\nExcellent service, the shop is very pleasant.\n\nAnd very good advice 👍",
+     "date": "2026-12-30"
+    },
     {
      "auteur": "Clément Murati",
      "note": 5,
@@ -119,17 +125,11 @@
      "note": 5,
      "texte": "(Translated by Google) Excellent, very good opticians\nHighly professional\n\n(Original)\nExcellent,   de très bons opticiens\nProfessionnels +++",
      "date": "2026-12-14"
-    },
-    {
-     "auteur": "Cécilia G",
-     "note": 5,
-     "texte": "(Translated by Google) Excellent welcome, good advice and speed.\n\n(Original)\nTrès bon accueil, bons conseils et rapidité.",
-     "date": "2026-12-12"
     }
    ],
    "totaux": {
-    "avis": 252,
-    "examens": 66,
+    "avis": 253,
+    "examens": 67,
     "impressions": 314,
     "impressions_depuis": "2026-01-01"
    }
@@ -387,8 +387,8 @@
     }
    ],
    "totaux": {
-    "avis": 314,
-    "examens": 87,
+    "avis": 320,
+    "examens": 88,
     "impressions": 41,
     "impressions_depuis": "2026-01-01"
    }
@@ -465,7 +465,7 @@
     }
    ],
    "totaux": {
-    "avis": 266,
+    "avis": 268,
     "examens": 12,
     "impressions": null,
     "impressions_depuis": null
@@ -858,7 +858,7 @@
    "totaux": {
     "avis": 45,
     "examens": 11,
-    "impressions": 53,
+    "impressions": 54,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -895,7 +895,7 @@
     }
    ],
    "totaux": {
-    "avis": 149,
+    "avis": 150,
     "examens": 8,
     "impressions": null,
     "impressions_depuis": null
@@ -1040,6 +1040,12 @@
    "ville": "RIBERAC",
    "derniers_avis": [
     {
+     "auteur": "Marie MENERET",
+     "note": 1,
+     "texte": "Personne  désagréable  je n y reviendrai  pas\n\n(Translated by Google)\nUnpleasant person, I won't be back.",
+     "date": "2026-12-30"
+    },
+    {
      "auteur": "pascal bernier",
      "note": 5,
      "texte": "(Translated by Google) Friendly team, good product\n\n(Original)\nEquipe sympa, bon produit",
@@ -1062,16 +1068,10 @@
      "note": 5,
      "texte": "(Translated by Google) A huge thank you to the entire Atol team for their kindness, availability, and professionalism! I was having a problem with my health insurance regarding my son's glasses, and they were remarkably patient and understanding. They truly did everything they could to find a solution and resolve the situation as quickly as possible.\n\nBeyond their efficiency, it was their warm welcome, their attentiveness, and their willingness to help that truly touched me. It's so pleasant to encounter such welcoming and dedicated professionals!\n\nI wholeheartedly recommend this optician! I am absolutely delighted and completely satisfied with their service. 😊\n\n(Original)\nUn grand merci à toute l’équipe d’Atol pour leur gentillesse, leur disponibilité et leur professionnalisme ! J’étais confrontée à un problème avec ma mutuelle pour les lunettes de mon fils, et ils ont été d’une patience et d’une bienveillance remarquables. Ils ont vraiment tout fait pour trouver une solution et régler la situation le plus rapidement possible.\n\nAu-delà de leur efficacité, c’est surtout leur accueil chaleureux, leur écoute et leur volonté d’aider qui m’ont énormément touchée. C’est tellement agréable de rencontrer des professionnels aussi accueillants et investis !\n\nJe recommande cet opticien les yeux fermés ! Je suis vraiment ravie et entièrement satisfaite de leur service. 😊",
      "date": "2026-11-18"
-    },
-    {
-     "auteur": "Catherine Côté",
-     "note": 5,
-     "texte": "(Translated by Google) Always loyal to your store and especially to Aurélie, who is very welcoming and extremely professional.\nThank you!\n\n(Original)\nToujours fidèles à votre magasin et surtout à Aurelie, très accueillante et hyper professionnelle\nMerci à elle",
-     "date": "2026-11-18"
     }
    ],
    "totaux": {
-    "avis": 67,
+    "avis": 68,
     "examens": 15,
     "impressions": 86,
     "impressions_depuis": "2026-01-01"
@@ -1392,6 +1392,12 @@
    "ville": "SAINT-ASTIER",
    "derniers_avis": [
     {
+     "auteur": "Anna Lasvigne",
+     "note": 5,
+     "texte": "Guillaume, l'opticien vient de sauver mes vacances. Adaptation de mes verres sur une nouvelle monture.\nJe recommande vivement, Guillaume prend le temps d'effectuer tout les réglages, avec beaucoup de gentillesse.\n\n(Translated by Google)\nGuillaume, the optician, just saved my vacation. He fitted my lenses to a new frame.\n\nI highly recommend him; Guillaume takes the time to make all the adjustments, and he's very kind.",
+     "date": "2026-12-30"
+    },
+    {
      "auteur": "Fran24 “Fran24”",
      "note": 5,
      "texte": "Personne trés agréable Trouve toujours des solutions j adore merci\n\n(Translated by Google)\nA very pleasant person. Always finds solutions. I love it, thank you.",
@@ -1414,16 +1420,10 @@
      "note": 5,
      "texte": "(Translated by Google) Impeccable service and very satisfied with the professionalism of the staff.\n\n(Original)\nAccueil impeccable et très satisfait du professionnalisme des employées",
      "date": "2026-11-27"
-    },
-    {
-     "auteur": "nancy cardenas",
-     "note": 5,
-     "texte": "(Translated by Google) Excellent service. Quick and efficient work. Thank you.\n\n(Original)\nTrès bon accueil. Travail rapide et efficace. Merci.",
-     "date": "2026-11-26"
     }
    ],
    "totaux": {
-    "avis": 64,
+    "avis": 65,
     "examens": 8,
     "impressions": 58,
     "impressions_depuis": "2026-01-01"
@@ -1435,6 +1435,12 @@
    "enseigne": "ATOL",
    "ville": "THIVIERS",
    "derniers_avis": [
+    {
+     "auteur": "Andy Demarthon",
+     "note": 5,
+     "texte": "Rien a dire rapide et efficace pour mon fils même une veille de fête\n\n(Translated by Google)\nNothing to say, quick and efficient for my son, even on the eve of a party",
+     "date": "2026-12-30"
+    },
     {
      "auteur": "Florence Planchon",
      "note": 5,
@@ -1458,18 +1464,12 @@
      "note": 5,
      "texte": "(Translated by Google) A truly efficient 3D printing eyeglass repair service! Being able to get your glasses repaired the same day without waiting is a real lifesaver! I highly recommend it!\n\n(Original)\nUn service de réparation des lunettes en impression 3D vraiment efficace ! Pouvoir avoir ses lunettes de réparé le jour même sans attente ça sauve vraiment la vie ! Je recommande fortement !",
      "date": "2026-11-13"
-    },
-    {
-     "auteur": "patricia bordas",
-     "note": 4,
-     "texte": "(Translated by Google) I went to Atol to get new glasses and unfortunately broke mine due to mishandling. But just like that, I left with a temporary pair thanks to the 3D printer. Efficiency, speed, and quality. Thank you to the whole team.\n\n(Original)\nJe suis venue chez Atol pour changer mes lunettes et par malchance j'ai cassé les miennes par mauvaise manipulation. Et hop , je suis repartie avec une paire provisoire grâce à l'imprimante 3D . Efficacité, rapidité et qualité. Merci à toute l'équipe.",
-     "date": "2026-11-12"
     }
    ],
    "totaux": {
-    "avis": 138,
+    "avis": 139,
     "examens": 17,
-    "impressions": 120,
+    "impressions": 122,
     "impressions_depuis": "2026-01-01"
    }
   },
@@ -5238,16 +5238,16 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.9,
-    "avis_cumules": 252,
+    "avis_cumules": 253,
     "faces": 1,
     "branches": 0,
     "goodies": 0,
     "impressions": 1,
-    "demandes": 0,
-    "soumis": 0,
-    "valides": 0,
+    "demandes": 1,
+    "soumis": 1,
+    "valides": 1,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -7568,9 +7568,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
-    "note": 4.6,
-    "avis_cumules": 67,
+    "avis_nouveaux": 1,
+    "note": 4.5,
+    "avis_cumules": 68,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -9432,13 +9432,13 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 1,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 138,
-    "faces": 1,
-    "branches": 1,
+    "avis_cumules": 139,
+    "faces": 2,
+    "branches": 2,
     "goodies": 0,
-    "impressions": 2,
+    "impressions": 4,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -10830,9 +10830,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 4.7,
-    "avis_cumules": 64,
+    "avis_cumules": 65,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
@@ -15024,9 +15024,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 1,
     "note": 5,
-    "avis_cumules": 149,
+    "avis_cumules": 150,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -15959,10 +15959,10 @@
     "avis_nouveaux": 0,
     "note": 4.8,
     "avis_cumules": 45,
-    "faces": 0,
+    "faces": 1,
     "branches": 0,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 1,
     "demandes": 0,
     "soumis": 0,
     "valides": 0,
@@ -16888,16 +16888,16 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 7,
+    "avis_nouveaux": 13,
     "note": 5,
-    "avis_cumules": 314,
+    "avis_cumules": 320,
     "faces": 0,
     "branches": 0,
     "goodies": 0,
     "impressions": 0,
-    "demandes": 1,
-    "soumis": 1,
-    "valides": 0,
+    "demandes": 2,
+    "soumis": 2,
+    "valides": 2,
     "sources": "avis + lyleoo + oomade"
    }
   ],
@@ -17354,9 +17354,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
+    "avis_nouveaux": 2,
     "note": 4.9,
-    "avis_cumules": 266,
+    "avis_cumules": 268,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -18113,10 +18113,10 @@
     "avis_nouveaux": 2,
     "note": 4.9,
     "avis_cumules": 220,
-    "faces": 0,
-    "branches": 0,
+    "faces": 1,
+    "branches": 1,
     "goodies": 0,
-    "impressions": 0,
+    "impressions": 2,
     "demandes": null,
     "soumis": null,
     "valides": null,
