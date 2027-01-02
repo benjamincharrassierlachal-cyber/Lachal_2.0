@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:00:03",
+ "generated_at": "2027-01-02T08:00:04",
  "trophy_start_date": null,
  "stores": [
   {
@@ -53,6 +53,12 @@
    "ville": "BERGERAC",
    "derniers_avis": [
     {
+     "auteur": "quentin revel",
+     "note": 5,
+     "texte": "Merci a Stéphanie, souriante aimable et très professionnel. Je recommande.\n\n(Translated by Google)\nThank you to Stéphanie, who is smiling, friendly and very professional. I recommend her.",
+     "date": "2027-01-01"
+    },
+    {
      "auteur": "hervé thierry",
      "note": 5,
      "texte": "Professionnel sympathique et efficace\n\n(Translated by Google)\nFriendly and efficient professional",
@@ -75,16 +81,10 @@
      "note": 5,
      "texte": "Ma petite fille, en vacances chez moi, avait besoin d'un réglage de ses lunettes. J'ai été accueillie avec sympathie et surtout une extrême bienveillance vis à vis de ma petite fille. Je recommande les yeux fermés à 200 %\n\n(Translated by Google)\nMy granddaughter, who was visiting me on vacation, needed her glasses adjusted. I was greeted with warmth and, above all, with exceptional kindness towards my little girl. I recommend them without hesitation, 200%!",
      "date": "2026-12-23"
-    },
-    {
-     "auteur": "Virginie Rode",
-     "note": 5,
-     "texte": "Opticiens excellent\nAccueillant toujours à l’écoute et de mon conseil\nTout le personnel est super\n\n(Translated by Google)\nExcellent opticians. Always welcoming, attentive, and helpful with my advice. All the staff are great.",
-     "date": "2026-12-22"
     }
    ],
    "totaux": {
-    "avis": 220,
+    "avis": 221,
     "examens": null,
     "impressions": 128,
     "impressions_depuis": "2026-01-01"
@@ -426,7 +426,7 @@
     }
    ],
    "totaux": {
-    "avis": 231,
+    "avis": 232,
     "examens": null,
     "impressions": null,
     "impressions_depuis": null
@@ -693,6 +693,12 @@
    "ville": "MONTBRON",
    "derniers_avis": [
     {
+     "auteur": "Philippe Jaouen",
+     "note": 4,
+     "texte": "Très bon accueil et services de qualité, je recommande.\n\n(Translated by Google)\nExcellent welcome and quality service, I recommend it.",
+     "date": "2027-01-01"
+    },
+    {
      "auteur": "Marielle Dormoy",
      "note": 5,
      "texte": "(Translated by Google) Excellent intervention, I highly recommend it\n\n(Original)\nMagnifique intervention je recommande fortement",
@@ -715,16 +721,10 @@
      "note": 5,
      "texte": "Bonjour très satisfaite de tout l'accueil la prise en charge et la réception de mes lunettes\nJe recommande\n\n(Translated by Google)\nHello, very satisfied with all the welcome, the support and receipt of my glasses\nI recommend",
      "date": "2024-04-27"
-    },
-    {
-     "auteur": "Jérôme Verlaine",
-     "note": 5,
-     "texte": "Opticienne vraiment très professionnelle magasin très sympa. Merci.\n\n(Translated by Google)\nReally very professional optician, very nice store. THANKS.",
-     "date": "2023-08-10"
     }
    ],
    "totaux": {
-    "avis": 8,
+    "avis": 9,
     "examens": 10,
     "impressions": null,
     "impressions_depuis": null
@@ -9898,9 +9898,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 0,
-    "note": 5,
-    "avis_cumules": 8,
+    "avis_nouveaux": 1,
+    "note": 4.9,
+    "avis_cumules": 9,
     "faces": null,
     "branches": null,
     "goodies": null,
@@ -12237,7 +12237,7 @@
     "impressions": null,
     "demandes": 1,
     "soumis": 1,
-    "valides": 0,
+    "valides": 1,
     "sources": "avis + lyleoo"
    }
   ],
@@ -18110,9 +18110,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 220,
+    "avis_cumules": 221,
     "faces": 3,
     "branches": 1,
     "goodies": 0,
@@ -18400,9 +18400,9 @@
     "semaine": "2026-S53",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "avis_nouveaux": 2,
+    "avis_nouveaux": 3,
     "note": 4.9,
-    "avis_cumules": 231,
+    "avis_cumules": 232,
     "faces": null,
     "branches": null,
     "goodies": null,
